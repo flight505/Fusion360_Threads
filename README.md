@@ -9,10 +9,11 @@ Custom thread profiles optimized for FDM 3D printing, designed to work reliably 
 General-purpose threads with print-friendly pitches:
 - **V-threads** (2-60mm) - 60° profile, standard metric sizing
 - **Buttress threads** (12-63mm) - 45° profile, optimized for jars/containers
+- **Triple-start threads** (12-60mm) - 3× faster travel, quick-action closures ⚡ NEW
 
 **Best for:** General purpose threading, standard applications, when support material is acceptable
 
-[📖 Read full documentation](docs/TRADITIONAL_THREADS.md) | [📁 Get XML files](examples/traditional/)
+[📖 Read full documentation](docs/TRADITIONAL_THREADS.md) | [📁 Get XML files](examples/traditional/) | [⚡ Multi-start](examples/multi-start/)
 
 ### 🍾 [SSR: Self-Supporting Rounded Threads](docs/SSR_THREADS.md) ⭐ NEW
 
@@ -78,15 +79,18 @@ Customize sizes, pitches, and tolerances by editing the generator scripts.
 fusion360-threads/
 ├── examples/              # Ready-to-use XML files
 │   ├── traditional/      # V-threads and Buttress (3 files)
-│   └── ssr/              # Self-Supporting Rounded (3 files)
+│   ├── ssr/              # Self-Supporting Rounded (3 files)
+│   └── multi-start/      # Triple-start threads (1 file)
 ├── generators/           # Python scripts to generate custom threads
 │   ├── traditional_threads.py
 │   ├── ssr_threads.py
+│   ├── triple_start_threads.py
 │   └── README.md        # Customization guide
 ├── docs/                # Detailed documentation
 │   ├── SSR_THREADS.md          # SSR thread system guide
 │   ├── TRADITIONAL_THREADS.md   # Traditional thread guide
-│   └── INSTALLATION.md          # Installation instructions
+│   ├── INSTALLATION.md          # Installation instructions
+│   └── research/                # Deep research documents
 └── output/              # Your custom generated XMLs go here
 ```
 
@@ -136,6 +140,7 @@ Standard thread profiles (metric, UTS, etc.) are designed for metal machining an
 | V Small | 2-12mm | 0.40-1.75mm | C10-C30 | [V_Small_2_12.xml](examples/traditional/V_Small_2_12.xml) |
 | V Large | 12-60mm | 1.75-6.00mm | C20-C50 | [V_Large_12_60.xml](examples/traditional/V_Large_12_60.xml) |
 | Buttress 45° | 12-63mm | 3.0-5.0mm | C15-C40 | [Buttress_12_63.xml](examples/traditional/Buttress_12_63.xml) |
+| **Triple-Start** ⚡ | **12-60mm** | **4.5-18.0mm lead** | **C15-C40** | **[Triple_Start_12_60.xml](examples/multi-start/Triple_Start_12_60.xml)** |
 
 ### SSR Profiles ⭐
 
@@ -189,6 +194,11 @@ May require supports depending on geometry. Orient to minimize overhangs.
 ### General Purpose
 **Use:** [V Large](examples/traditional/V_Large_12_60.xml)
 **Example:** Standard metric-style threads, wider pitches
+
+### Quick-Action Closures / Lead Screws ⚡
+**Use:** [Triple-Start](examples/multi-start/Triple_Start_12_60.xml)
+**Example:** M30 × Ph9.0P3.0 (3-start) - Opens/closes in 1-2 turns
+**Print:** Vertically oriented, C20-C25 tolerance, 0.12-0.15mm layers
 
 ---
 
