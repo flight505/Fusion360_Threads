@@ -54,8 +54,8 @@ Innovative thread system that prints **without support material**:
 
 ```bash
 # Clone repository
-git clone <your-repo-url>
-cd fusion360-threads
+git clone https://github.com/flight505/Fusion360_Threads.git
+cd Fusion360_Threads
 
 # Generate traditional threads
 python generators/traditional_threads.py
