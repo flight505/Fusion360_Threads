@@ -1,0 +1,253 @@
+# Fusion 360 3D-Printable Thread Profiles
+
+Custom thread profiles optimized for FDM 3D printing, designed to work reliably with consumer 3D printers.
+
+## 🎯 Two Thread Systems
+
+### 🔩 [Traditional 3D-Printable Threads](docs/TRADITIONAL_THREADS.md)
+
+General-purpose threads with print-friendly pitches:
+- **V-threads** (2-60mm) - 60° profile, standard metric sizing
+- **Buttress threads** (12-63mm) - 45° profile, optimized for jars/containers
+
+**Best for:** General purpose threading, standard applications, when support material is acceptable
+
+[📖 Read full documentation](docs/TRADITIONAL_THREADS.md) | [📁 Get XML files](examples/traditional/)
+
+### 🍾 [SSR: Self-Supporting Rounded Threads](docs/SSR_THREADS.md) ⭐ NEW
+
+Innovative thread system that prints **without support material**:
+- **30° flank angles** - Creates ~35° overhangs (well under 45° FDM limit)
+- **Rounded profile** - Eliminates sharp corners for smooth printing
+- **Bottom-up printing** - Print with threads facing up, no supports needed
+- **Three size ranges** - Small (10-24mm), Medium (24-42mm), Large (42-60mm)
+
+**Best for:** Bottles, containers, lids, water-tight seals, support-free printing
+
+[📖 Read full documentation](docs/SSR_THREADS.md) | [📁 Get XML files](examples/ssr/)
+
+---
+
+## 🚀 Quick Start
+
+### Option 1: Use Pre-Generated Profiles
+
+**Fastest way to get started:**
+
+1. **Download XML files** from [`examples/`](examples/) directory:
+   - [`examples/traditional/`](examples/traditional/) - V-threads and Buttress
+   - [`examples/ssr/`](examples/ssr/) - Self-Supporting Rounded threads
+
+2. **Install in Fusion 360:**
+   - **Windows:** `%localappdata%\Autodesk\webdeploy\Production\<version>\Fusion\Server\Fusion\Configuration\ThreadData`
+   - **macOS:** `~/Library/Application Support/Autodesk/Webdeploy/production/<version>/...ThreadData`
+
+3. **Restart Fusion 360**
+
+4. **Use:** Create → Thread → Select your thread type
+
+[📖 Detailed installation instructions](docs/INSTALLATION.md)
+
+### Option 2: Generate Custom Threads
+
+**For customization:**
+
+```bash
+# Clone repository
+git clone <your-repo-url>
+cd fusion360-threads
+
+# Generate traditional threads
+python generators/traditional_threads.py
+
+# Generate SSR threads
+python generators/ssr_threads.py
+
+# XMLs appear in output/ directory
+```
+
+Customize sizes, pitches, and tolerances by editing the generator scripts.
+
+[📖 Customization guide](generators/README.md)
+
+---
+
+## 📂 Repository Structure
+
+```
+fusion360-threads/
+├── examples/              # Ready-to-use XML files
+│   ├── traditional/      # V-threads and Buttress (3 files)
+│   └── ssr/              # Self-Supporting Rounded (3 files)
+├── generators/           # Python scripts to generate custom threads
+│   ├── traditional_threads.py
+│   ├── ssr_threads.py
+│   └── README.md        # Customization guide
+├── docs/                # Detailed documentation
+│   ├── SSR_THREADS.md          # SSR thread system guide
+│   ├── TRADITIONAL_THREADS.md   # Traditional thread guide
+│   └── INSTALLATION.md          # Installation instructions
+└── output/              # Your custom generated XMLs go here
+```
+
+---
+
+## 🎓 Why These Thread Profiles?
+
+Standard thread profiles (metric, UTS, etc.) are designed for metal machining and don't work well for FDM 3D printing:
+
+| Issue | Standard Threads | Our Profiles |
+|-------|-----------------|--------------|
+| **Pitch too fine** | 0.5-1.5mm typical | 1.25-6.0mm print-friendly |
+| **Sharp corners** | Square/sharp profile | Rounded for layer adhesion |
+| **Steep overhangs** | 60°+ angles | ≤35° for SSR threads |
+| **Needs supports** | Yes for bottles | No (SSR only) |
+| **Tight tolerances** | ±0.1mm or less | Clearance classes for printing |
+
+---
+
+## 🔧 Thread Comparison
+
+### When to Use Traditional Threads
+
+✅ General purpose threading
+✅ Standard metric sizing needed
+✅ Support material is okay
+✅ Sizes 2-60mm
+✅ Compatible with existing designs
+
+### When to Use SSR Threads
+
+✅ **Bottles and containers**
+✅ **No support material available**
+✅ Water-tight seals needed
+✅ Bottom-up print orientation
+✅ Sizes 10-60mm
+✅ Faster printing (no support removal)
+
+---
+
+## 📋 Available Thread Profiles
+
+### Traditional Profiles
+
+| Profile | Size Range | Pitch Range | Classes | File |
+|---------|-----------|-------------|---------|------|
+| V Small | 2-12mm | 0.40-1.75mm | C10-C30 | [V_Small_2_12.xml](examples/traditional/V_Small_2_12.xml) |
+| V Large | 12-60mm | 1.75-6.00mm | C20-C50 | [V_Large_12_60.xml](examples/traditional/V_Large_12_60.xml) |
+| Buttress 45° | 12-63mm | 3.0-5.0mm | C15-C40 | [Buttress_12_63.xml](examples/traditional/Buttress_12_63.xml) |
+
+### SSR Profiles ⭐
+
+| Profile | Size Range | Pitch Range | Classes | File |
+|---------|-----------|-------------|---------|------|
+| SSR Small | 10-24mm | 1.25-3.00mm | T10-T35 | [SSR_Small_10_24.xml](examples/ssr/SSR_Small_10_24.xml) |
+| SSR Medium | 24-42mm | 3.00-4.50mm | T15-T40 | [SSR_Medium_24_42.xml](examples/ssr/SSR_Medium_24_42.xml) |
+| SSR Large | 42-60mm | 4.50-6.00mm | T20-T50 | [SSR_Large_42_60.xml](examples/ssr/SSR_Large_42_60.xml) |
+
+**Tolerance Classes:**
+- **Traditional (C-classes):** Radial clearance in 0.01mm (C20 = 0.20mm clearance)
+- **SSR (T-classes):** Radial clearance in 0.01mm (T25 = 0.25mm clearance)
+
+---
+
+## 🖨️ Print Orientation Guide
+
+### Traditional Threads
+May require supports depending on geometry. Orient to minimize overhangs.
+
+### SSR Threads (Self-Supporting)
+```
+  ╔═══════╗  ← Threads facing UP ✓
+  ║       ║
+  ║       ║  ← Bottle wall
+  ║       ║
+  ╚═══════╝  ← Bottom on build plate
+```
+
+**✓ DO:** Print bottom-up (threads facing up)
+**✗ DON'T:** Print threads facing down
+
+---
+
+## 🛠️ Typical Use Cases
+
+### Water Bottles / Storage Containers
+**Use:** [SSR Large](examples/ssr/SSR_Large_42_60.xml)
+**Example:** 48mm diameter, 5.0mm pitch, T25 tolerance
+**Print:** Bottom-up, no supports
+
+### Jar Lids / Canning
+**Use:** [Buttress 45°](examples/traditional/Buttress_12_63.xml)
+**Example:** 48mm diameter, 4.0mm pitch, C20 tolerance
+**Print:** With supports if needed
+
+### Small Caps / Vials
+**Use:** [SSR Small](examples/ssr/SSR_Small_10_24.xml) or [V Small](examples/traditional/V_Small_2_12.xml)
+**Example:** 12mm diameter, 1.75mm pitch, T20/C20 tolerance
+
+### General Purpose
+**Use:** [V Large](examples/traditional/V_Large_12_60.xml)
+**Example:** Standard metric-style threads, wider pitches
+
+---
+
+## 🧪 Tested With
+
+- **Printers:** FLSUN S1 Pro (Delta), Standard Cartesian FDM printers
+- **Materials:** PETG (Azurefilm HS), PLA, ABS
+- **Slicers:** Orca Slicer 2.3.1, PrusaSlicer, Cura
+- **Nozzles:** 0.4mm standard, CM2™ 0.4mm
+- **Layer Heights:** 0.12mm - 0.30mm
+
+Works with most FDM printers and materials. See [Installation Guide](docs/INSTALLATION.md) for slicer settings.
+
+---
+
+## 📚 Documentation
+
+- **[Installation Guide](docs/INSTALLATION.md)** - Platform-specific installation, slicer settings, troubleshooting
+- **[SSR Threads Guide](docs/SSR_THREADS.md)** - Complete guide to self-supporting threads
+- **[Traditional Threads Guide](docs/TRADITIONAL_THREADS.md)** - V-thread and Buttress documentation
+- **[Customization Guide](generators/README.md)** - How to modify and generate custom thread profiles
+
+---
+
+## 🤝 Contributing
+
+Contributions welcome! Feel free to:
+- Report issues or bugs
+- Suggest new thread profiles or size ranges
+- Share your print results and settings
+- Submit pull requests with improvements
+
+---
+
+## 📄 License
+
+MIT License - Free for personal and commercial use
+
+---
+
+## 🙏 Credits
+
+- **Based on:** Fusion 360 custom thread XML format
+- **Inspiration:** Trapezoidal thread generator by thomas.landahl
+- **3D Printing Research:** Hydra Research design rules, FDM overhang guidelines
+- **Tested by:** Community contributors
+
+---
+
+## ⚡ Quick Links
+
+- [Get Started →](docs/INSTALLATION.md)
+- [Examples →](examples/)
+- [Generate Custom →](generators/README.md)
+- [SSR Threads →](docs/SSR_THREADS.md)
+- [Traditional Threads →](docs/TRADITIONAL_THREADS.md)
+
+---
+
+**Version:** 1.0
+**Updated:** January 2025
+**Status:** Production Ready

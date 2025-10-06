@@ -1,0 +1,17 @@
+[project]
+name = "fusion360-threads"
+version = "1.0.0"
+description = "Custom 3D-printable thread profiles for Fusion 360"
+requires-python = ">=3.9"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Jesper"}
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
