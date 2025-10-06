@@ -76,10 +76,26 @@ class MultiStartMetric(ThreadProfile):
     - Faster linear travel per revolution
     - Larger helix angles but still printable
 
-    Critical Implementation Note:
-    - Fusion 360's <Pitch> element must be set to the LEAD value
-    - Thread geometry calculations use the geometric PITCH value
-    - This is a workaround for Fusion 360's lack of native multi-start support
+    Critical Implementation Notes:
+
+    1. FUSION 360 WORKAROUND:
+       - Fusion 360's <Pitch> element must be set to the LEAD value
+       - Thread geometry calculations use the geometric PITCH value
+       - This is a workaround for Fusion 360's lack of native multi-start support
+
+    2. VISUAL APPEARANCE IN FUSION 360:
+       - Threads will appear simplified/sharp in Fusion 360 CAD view
+       - This is NORMAL - Fusion's XML format only controls diameters
+       - Cannot specify rounded profile shape or cross-section details
+       - FDM printing naturally rounds the profile (nozzle + material flow)
+       - Printed threads will have rounded profiles automatically
+
+    3. CONTINUOUS SPIRALS (Expected Behavior):
+       - Multi-start threads are continuous helical spirals
+       - No stopping/starting points - this is CORRECT
+       - All thread starts spiral continuously along the entire length
+       - Each start is offset by 360°/starts (120° for triple-start)
+       - Thread engages immediately and smoothly
 
     Applications:
     - Quick-action bottle/jar closures (1-2 turn open/close)

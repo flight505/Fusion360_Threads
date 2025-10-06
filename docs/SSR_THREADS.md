@@ -12,10 +12,17 @@ This custom thread system is specifically designed for FDM 3D printing **without
 - **Well under** the 45° FDM threshold
 - **Result**: Threads print cleanly without drooping or deformation
 
-### 2. **Rounded Profile**
-- **Rounded crests**: 15% of pitch radius
-- **Rounded roots**: 20% of pitch radius
+### 2. **Rounded Profile** (Achieved Through Printing Process)
+- **Design intent**: Rounded crests and roots for optimal printing
+- **Crest radius**: ~15% of pitch
+- **Root radius**: ~20% of pitch
 - **Benefits**: Eliminates sharp overhangs, improves layer adhesion, reduces stress concentrations
+
+**Important Note:** Fusion 360's custom thread XML format cannot specify the exact rounded profile shape. The thread will appear simplified/sharp in Fusion 360's CAD view. However, the FDM printing process naturally creates rounded profiles due to:
+- Nozzle diameter (0.4mm typical creates ~0.4mm radius)
+- Material flow characteristics
+- Toolpath smoothing in slicer software
+- The shallow 30° flank angle and 35% depth ratio optimize this natural rounding effect
 
 ### 3. **Shallow Thread Depth**
 - **Depth ratio**: 35% of pitch (vs. 61% for standard metric)

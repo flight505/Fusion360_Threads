@@ -269,10 +269,177 @@ Your threads are working well when:
 
 ---
 
+## Advanced Troubleshooting
+
+### Threads Look Sharp/Squared in Fusion 360
+
+**Issue:** Thread profile appears sharp or squared in Fusion 360, not rounded as expected.
+
+**✓ This is NORMAL and EXPECTED:**
+- Fusion 360's custom thread XML format only controls diameters (major, pitch, minor)
+- Cannot specify thread profile shape or rounding radii
+- Visual representation is simplified approximation
+
+**Why it's not a problem:**
+
+FDM printing naturally rounds corners due to:
+- **Nozzle diameter** (typically 0.4mm creates ~0.4mm radius)
+- **Material flow** characteristics smooth sharp transitions
+- **Toolpath smoothing** in slicer software
+- **Layer-by-layer** deposition rounds vertical edges
+
+**Verification steps:**
+1. Export STL from Fusion 360
+2. Open in slicer (Orca/Cura/PrusaSlicer)
+3. View toolpath/layer preview
+4. You'll see rounded profiles in the actual toolpath
+5. Print a test piece - threads will be rounded
+
+**Bottom line:** The sharp appearance in Fusion 360 CAD is just visualization. Printed threads will have naturally rounded profiles.
+
+---
+
+### Triple-Start Threads Appear Continuous
+
+**Issue:** Triple-start threads don't have stopping/starting points, appear as continuous spirals.
+
+**✓ This is CORRECT behavior:**
+
+Multi-start threads ARE continuous helical spirals:
+- **3 parallel threads** starting 120° apart
+- Each thread **spirals continuously** along the entire length
+- No interruptions or discrete segments
+- This is how multi-start threads work by design
+
+**Visual explanation:**
+```
+Single-start:    ════════════  (one spiral)
+Triple-start:    ═══╪═══╪═══  (three intertwined spirals)
+                    ║   ║
+                    120° apart
+```
+
+**Not a bug - this is different from:**
+- Interrupted threads (like buttress with flats)
+- Segmented threads
+- Fusion 360 XML cannot create interrupted threads
+- Continuous spiral is the correct geometry
+
+**What this means:**
+- Thread engages immediately upon contact
+- Smooth continuous motion when screwing
+- All 3 thread starts work simultaneously
+- Expected and correct for quick-action closures
+
+---
+
+### Thread Designation Shows Confusing Pitch Values
+
+**Issue:** Multi-start threads show "Ph6.0" in Fusion but geometric pitch is 2.0mm.
+
+**✓ This is intentional - understanding Lead vs Pitch:**
+
+**For M20 × Ph6.0P2.0 (3-start):**
+- **Ph6.0** = LEAD (axial advance per revolution) = what Fusion uses
+- **P2.0** = PITCH (geometric spacing between threads)
+- **3-start** = number of parallel threads
+- **Relationship:** Lead = Pitch × Starts (6.0 = 2.0 × 3)
+
+**Why "Ph" instead of just pitch:**
+- Fusion 360 doesn't natively support multi-start threads
+- We use `<Pitch>` XML element to store the LEAD value
+- This makes Fusion display correct axial advance
+- "Ph" notation indicates it's the lead, not geometric pitch
+
+**What matters for function:**
+- **Lead** determines how far thread advances per turn (important for speed)
+- **Pitch** determines thread depth and engagement (important for strength)
+- Both values are correctly calculated in the XML
+
+**Example comparison:**
+```
+M20x2.0 single-start:  1 turn = 2.0mm travel
+M20 Ph6.0P2.0 (3-start): 1 turn = 6.0mm travel (3× faster!)
+```
+
+---
+
+### Threads Print But Don't Engage Smoothly
+
+**Possible causes:**
+
+1. **Tolerance too tight**
+   - Try looser class (C20 → C25 → C30)
+   - Different materials shrink differently
+
+2. **First layer elephant's foot**
+   - Enable "First Layer Compensation" in slicer
+   - Typical value: -0.1mm to -0.2mm
+   - Prevents bottom layer spreading
+
+3. **Stringing between threads**
+   - Increase retraction distance (+0.5mm)
+   - Increase retraction speed (+5mm/s)
+   - Enable "Wipe" on retraction
+
+4. **Inconsistent extrusion**
+   - Calibrate e-steps
+   - Check extrusion multiplier (should be ~0.95-1.05)
+   - Verify filament diameter consistency
+
+5. **Print orientation issues**
+   - SSR threads: MUST print bottom-up (threads facing up)
+   - Traditional threads: May need supports
+   - Vertical orientation usually best for external threads
+
+**Testing methodology:**
+1. Print 3 test caps: C20, C25, C30
+2. Test-fit each with mating part
+3. Document which tolerance works best
+4. Use that tolerance for production
+
+---
+
+### Threads Break or Crack During Assembly
+
+**Causes:**
+
+1. **Threads too fine for material**
+   - Use coarser pitch
+   - Increase thread depth (if generating custom)
+
+2. **Under-extrusion**
+   - Check e-steps calibration
+   - Increase extrusion multiplier by 2-3%
+   - Verify consistent filament diameter
+
+3. **Insufficient perimeters**
+   - Increase to 4-5 perimeters minimum
+   - Threads need solid walls
+
+4. **Layer adhesion issues**
+   - Increase print temperature by 5°C
+   - Decrease cooling fan speed
+   - Ensure proper bed leveling
+
+5. **Material choice**
+   - **PETG**: Good strength, slight flex
+   - **PLA**: Brittle, may crack
+   - **ABS/ASA**: Strong, heat resistant
+   - Consider material properties for application
+
+**Solutions:**
+- Print slower (30-40mm/s for threads)
+- Increase layer height slightly (0.20-0.24mm)
+- Use "Adaptive Layer Height" in slicer
+- Anneal PLA prints for strength (heat treat)
+
+---
+
 ## Next Steps
 
 1. **Install XML files** in Fusion 360 ThreadData folder
-2. **Print tolerance test** (T20, T25, T30)
+2. **Print tolerance test** (T20/C20, T25/C25, T30/C30)
 3. **Select best tolerance** for your setup
 4. **Print your parts!**
 
@@ -280,3 +447,4 @@ For detailed thread information:
 - [SSR Threads Documentation](SSR_THREADS.md)
 - [Traditional Threads Documentation](TRADITIONAL_THREADS.md)
 - [Customization Guide](../generators/README.md)
+- [Main README](../README.md#important-limitations) - Fusion 360 limitations

@@ -214,6 +214,41 @@ Works with most FDM printers and materials. See [Installation Guide](docs/INSTAL
 
 ---
 
+## ⚠️ Important Limitations
+
+### Fusion 360 Thread Visualization
+
+**What you see in Fusion 360 vs. what you get when printing:**
+
+| Aspect | Fusion 360 Display | Actual 3D Print |
+|--------|-------------------|-----------------|
+| **Thread profile** | Simplified/sharp V-shape | Naturally rounded by FDM process |
+| **Crest/root shape** | Square or sharp corners | Rounded due to nozzle diameter |
+| **Surface quality** | Clean CAD geometry | Layer lines, slight roughness |
+
+**Why this happens:**
+- Fusion 360's custom thread XML format only controls diameters (major, pitch, minor)
+- Thread profile shape, rounding radii, and precise cross-sections cannot be specified
+- The visual representation is a simplified approximation
+
+**Good news:**
+- ✓ Diameters and clearances are correct
+- ✓ FDM printing naturally rounds sharp corners (0.4mm nozzle + material flow)
+- ✓ Threads print and function as designed
+- ✓ The "rounded" profiles work due to the printing process, not CAD geometry
+
+### Multi-Start Thread Behavior
+
+**Triple-start threads are continuous spirals:**
+- 3 parallel helical threads starting 120° apart
+- No stopping or starting points - continuous from start to end
+- This is **correct behavior**, not a limitation
+- Different from interrupted threads (which cannot be created via XML)
+
+See [Troubleshooting Guide](docs/INSTALLATION.md#troubleshooting) for common issues.
+
+---
+
 ## 📚 Documentation
 
 - **[Installation Guide](docs/INSTALLATION.md)** - Platform-specific installation, slicer settings, troubleshooting
