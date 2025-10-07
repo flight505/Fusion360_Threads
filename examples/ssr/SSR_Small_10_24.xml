@@ -102,99 +102,102 @@
         <TapDrill>9.475</TapDrill>
       </Thread>
     </Designation>
+  </ThreadSize>
+  <ThreadSize>
+    <Size>11</Size>
     <Designation>
-      <ThreadDesignation>SSR10x1.5</ThreadDesignation>
-      <CTD>SSR10x1.5</CTD>
+      <ThreadDesignation>SSR11x1.5</ThreadDesignation>
+      <CTD>SSR11x1.5</CTD>
       <Pitch>1.5</Pitch>
       <Thread>
         <Gender>external</Gender>
         <Class>T10</Class>
-        <MajorDia>9.9</MajorDia>
-        <PitchDia>9.375</PitchDia>
-        <MinorDia>8.85</MinorDia>
+        <MajorDia>10.9</MajorDia>
+        <PitchDia>10.38</PitchDia>
+        <MinorDia>9.85</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T10</Class>
-        <MajorDia>10.1</MajorDia>
-        <PitchDia>9.575</PitchDia>
-        <MinorDia>9.05</MinorDia>
-        <TapDrill>9.05</TapDrill>
+        <MajorDia>11.1</MajorDia>
+        <PitchDia>10.57</PitchDia>
+        <MinorDia>10.05</MinorDia>
+        <TapDrill>10.05</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T15</Class>
-        <MajorDia>9.85</MajorDia>
-        <PitchDia>9.325</PitchDia>
-        <MinorDia>8.8</MinorDia>
+        <MajorDia>10.85</MajorDia>
+        <PitchDia>10.32</PitchDia>
+        <MinorDia>9.8</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T15</Class>
-        <MajorDia>10.15</MajorDia>
-        <PitchDia>9.625</PitchDia>
-        <MinorDia>9.1</MinorDia>
-        <TapDrill>9.1</TapDrill>
+        <MajorDia>11.15</MajorDia>
+        <PitchDia>10.62</PitchDia>
+        <MinorDia>10.1</MinorDia>
+        <TapDrill>10.1</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T20</Class>
-        <MajorDia>9.8</MajorDia>
-        <PitchDia>9.275</PitchDia>
-        <MinorDia>8.75</MinorDia>
+        <MajorDia>10.8</MajorDia>
+        <PitchDia>10.28</PitchDia>
+        <MinorDia>9.75</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T20</Class>
-        <MajorDia>10.2</MajorDia>
-        <PitchDia>9.675</PitchDia>
-        <MinorDia>9.15</MinorDia>
-        <TapDrill>9.15</TapDrill>
+        <MajorDia>11.2</MajorDia>
+        <PitchDia>10.67</PitchDia>
+        <MinorDia>10.15</MinorDia>
+        <TapDrill>10.15</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T25</Class>
-        <MajorDia>9.75</MajorDia>
-        <PitchDia>9.225</PitchDia>
-        <MinorDia>8.7</MinorDia>
+        <MajorDia>10.75</MajorDia>
+        <PitchDia>10.22</PitchDia>
+        <MinorDia>9.7</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T25</Class>
-        <MajorDia>10.25</MajorDia>
-        <PitchDia>9.725</PitchDia>
-        <MinorDia>9.2</MinorDia>
-        <TapDrill>9.2</TapDrill>
+        <MajorDia>11.25</MajorDia>
+        <PitchDia>10.72</PitchDia>
+        <MinorDia>10.2</MinorDia>
+        <TapDrill>10.2</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T30</Class>
-        <MajorDia>9.7</MajorDia>
-        <PitchDia>9.175</PitchDia>
-        <MinorDia>8.65</MinorDia>
+        <MajorDia>10.7</MajorDia>
+        <PitchDia>10.17</PitchDia>
+        <MinorDia>9.65</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T30</Class>
-        <MajorDia>10.3</MajorDia>
-        <PitchDia>9.775</PitchDia>
-        <MinorDia>9.25</MinorDia>
-        <TapDrill>9.25</TapDrill>
+        <MajorDia>11.3</MajorDia>
+        <PitchDia>10.78</PitchDia>
+        <MinorDia>10.25</MinorDia>
+        <TapDrill>10.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T35</Class>
-        <MajorDia>9.65</MajorDia>
-        <PitchDia>9.125</PitchDia>
-        <MinorDia>8.6</MinorDia>
+        <MajorDia>10.65</MajorDia>
+        <PitchDia>10.12</PitchDia>
+        <MinorDia>9.6</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T35</Class>
-        <MajorDia>10.35</MajorDia>
-        <PitchDia>9.825</PitchDia>
-        <MinorDia>9.3</MinorDia>
-        <TapDrill>9.3</TapDrill>
+        <MajorDia>11.35</MajorDia>
+        <PitchDia>10.82</PitchDia>
+        <MinorDia>10.3</MinorDia>
+        <TapDrill>10.3</TapDrill>
       </Thread>
     </Designation>
   </ThreadSize>
@@ -295,99 +298,102 @@
         <TapDrill>11.3</TapDrill>
       </Thread>
     </Designation>
+  </ThreadSize>
+  <ThreadSize>
+    <Size>13</Size>
     <Designation>
-      <ThreadDesignation>SSR12x1.75</ThreadDesignation>
-      <CTD>SSR12x1.75</CTD>
+      <ThreadDesignation>SSR13x1.75</ThreadDesignation>
+      <CTD>SSR13x1.75</CTD>
       <Pitch>1.75</Pitch>
       <Thread>
         <Gender>external</Gender>
         <Class>T10</Class>
-        <MajorDia>11.9</MajorDia>
-        <PitchDia>11.29</PitchDia>
-        <MinorDia>10.68</MinorDia>
+        <MajorDia>12.9</MajorDia>
+        <PitchDia>12.29</PitchDia>
+        <MinorDia>11.68</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T10</Class>
-        <MajorDia>12.1</MajorDia>
-        <PitchDia>11.49</PitchDia>
-        <MinorDia>10.88</MinorDia>
-        <TapDrill>10.88</TapDrill>
+        <MajorDia>13.1</MajorDia>
+        <PitchDia>12.49</PitchDia>
+        <MinorDia>11.88</MinorDia>
+        <TapDrill>11.88</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T15</Class>
-        <MajorDia>11.85</MajorDia>
-        <PitchDia>11.24</PitchDia>
-        <MinorDia>10.62</MinorDia>
+        <MajorDia>12.85</MajorDia>
+        <PitchDia>12.24</PitchDia>
+        <MinorDia>11.62</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T15</Class>
-        <MajorDia>12.15</MajorDia>
-        <PitchDia>11.54</PitchDia>
-        <MinorDia>10.93</MinorDia>
-        <TapDrill>10.93</TapDrill>
+        <MajorDia>13.15</MajorDia>
+        <PitchDia>12.54</PitchDia>
+        <MinorDia>11.93</MinorDia>
+        <TapDrill>11.93</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T20</Class>
-        <MajorDia>11.8</MajorDia>
-        <PitchDia>11.19</PitchDia>
-        <MinorDia>10.58</MinorDia>
+        <MajorDia>12.8</MajorDia>
+        <PitchDia>12.19</PitchDia>
+        <MinorDia>11.58</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T20</Class>
-        <MajorDia>12.2</MajorDia>
-        <PitchDia>11.59</PitchDia>
-        <MinorDia>10.97</MinorDia>
-        <TapDrill>10.97</TapDrill>
+        <MajorDia>13.2</MajorDia>
+        <PitchDia>12.59</PitchDia>
+        <MinorDia>11.97</MinorDia>
+        <TapDrill>11.97</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T25</Class>
-        <MajorDia>11.75</MajorDia>
-        <PitchDia>11.14</PitchDia>
-        <MinorDia>10.53</MinorDia>
+        <MajorDia>12.75</MajorDia>
+        <PitchDia>12.14</PitchDia>
+        <MinorDia>11.53</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T25</Class>
-        <MajorDia>12.25</MajorDia>
-        <PitchDia>11.64</PitchDia>
-        <MinorDia>11.03</MinorDia>
-        <TapDrill>11.03</TapDrill>
+        <MajorDia>13.25</MajorDia>
+        <PitchDia>12.64</PitchDia>
+        <MinorDia>12.03</MinorDia>
+        <TapDrill>12.03</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T30</Class>
-        <MajorDia>11.7</MajorDia>
-        <PitchDia>11.09</PitchDia>
-        <MinorDia>10.47</MinorDia>
+        <MajorDia>12.7</MajorDia>
+        <PitchDia>12.09</PitchDia>
+        <MinorDia>11.47</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T30</Class>
-        <MajorDia>12.3</MajorDia>
-        <PitchDia>11.69</PitchDia>
-        <MinorDia>11.08</MinorDia>
-        <TapDrill>11.08</TapDrill>
+        <MajorDia>13.3</MajorDia>
+        <PitchDia>12.69</PitchDia>
+        <MinorDia>12.08</MinorDia>
+        <TapDrill>12.08</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T35</Class>
-        <MajorDia>11.65</MajorDia>
-        <PitchDia>11.04</PitchDia>
-        <MinorDia>10.43</MinorDia>
+        <MajorDia>12.65</MajorDia>
+        <PitchDia>12.04</PitchDia>
+        <MinorDia>11.43</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T35</Class>
-        <MajorDia>12.35</MajorDia>
-        <PitchDia>11.74</PitchDia>
-        <MinorDia>11.12</MinorDia>
-        <TapDrill>11.12</TapDrill>
+        <MajorDia>13.35</MajorDia>
+        <PitchDia>12.74</PitchDia>
+        <MinorDia>12.12</MinorDia>
+        <TapDrill>12.12</TapDrill>
       </Thread>
     </Designation>
   </ThreadSize>
@@ -488,99 +494,102 @@
         <TapDrill>13.12</TapDrill>
       </Thread>
     </Designation>
+  </ThreadSize>
+  <ThreadSize>
+    <Size>15</Size>
     <Designation>
-      <ThreadDesignation>SSR14x2</ThreadDesignation>
-      <CTD>SSR14x2</CTD>
+      <ThreadDesignation>SSR15x2</ThreadDesignation>
+      <CTD>SSR15x2</CTD>
       <Pitch>2</Pitch>
       <Thread>
         <Gender>external</Gender>
         <Class>T10</Class>
-        <MajorDia>13.9</MajorDia>
-        <PitchDia>13.2</PitchDia>
-        <MinorDia>12.5</MinorDia>
+        <MajorDia>14.9</MajorDia>
+        <PitchDia>14.2</PitchDia>
+        <MinorDia>13.5</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T10</Class>
-        <MajorDia>14.1</MajorDia>
-        <PitchDia>13.4</PitchDia>
-        <MinorDia>12.7</MinorDia>
-        <TapDrill>12.7</TapDrill>
+        <MajorDia>15.1</MajorDia>
+        <PitchDia>14.4</PitchDia>
+        <MinorDia>13.7</MinorDia>
+        <TapDrill>13.7</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T15</Class>
-        <MajorDia>13.85</MajorDia>
-        <PitchDia>13.15</PitchDia>
-        <MinorDia>12.45</MinorDia>
+        <MajorDia>14.85</MajorDia>
+        <PitchDia>14.15</PitchDia>
+        <MinorDia>13.45</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T15</Class>
-        <MajorDia>14.15</MajorDia>
-        <PitchDia>13.45</PitchDia>
-        <MinorDia>12.75</MinorDia>
-        <TapDrill>12.75</TapDrill>
+        <MajorDia>15.15</MajorDia>
+        <PitchDia>14.45</PitchDia>
+        <MinorDia>13.75</MinorDia>
+        <TapDrill>13.75</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T20</Class>
-        <MajorDia>13.8</MajorDia>
-        <PitchDia>13.1</PitchDia>
-        <MinorDia>12.4</MinorDia>
+        <MajorDia>14.8</MajorDia>
+        <PitchDia>14.1</PitchDia>
+        <MinorDia>13.4</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T20</Class>
-        <MajorDia>14.2</MajorDia>
-        <PitchDia>13.5</PitchDia>
-        <MinorDia>12.8</MinorDia>
-        <TapDrill>12.8</TapDrill>
+        <MajorDia>15.2</MajorDia>
+        <PitchDia>14.5</PitchDia>
+        <MinorDia>13.8</MinorDia>
+        <TapDrill>13.8</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T25</Class>
-        <MajorDia>13.75</MajorDia>
-        <PitchDia>13.05</PitchDia>
-        <MinorDia>12.35</MinorDia>
+        <MajorDia>14.75</MajorDia>
+        <PitchDia>14.05</PitchDia>
+        <MinorDia>13.35</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T25</Class>
-        <MajorDia>14.25</MajorDia>
-        <PitchDia>13.55</PitchDia>
-        <MinorDia>12.85</MinorDia>
-        <TapDrill>12.85</TapDrill>
+        <MajorDia>15.25</MajorDia>
+        <PitchDia>14.55</PitchDia>
+        <MinorDia>13.85</MinorDia>
+        <TapDrill>13.85</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T30</Class>
-        <MajorDia>13.7</MajorDia>
-        <PitchDia>13</PitchDia>
-        <MinorDia>12.3</MinorDia>
+        <MajorDia>14.7</MajorDia>
+        <PitchDia>14</PitchDia>
+        <MinorDia>13.3</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T30</Class>
-        <MajorDia>14.3</MajorDia>
-        <PitchDia>13.6</PitchDia>
-        <MinorDia>12.9</MinorDia>
-        <TapDrill>12.9</TapDrill>
+        <MajorDia>15.3</MajorDia>
+        <PitchDia>14.6</PitchDia>
+        <MinorDia>13.9</MinorDia>
+        <TapDrill>13.9</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T35</Class>
-        <MajorDia>13.65</MajorDia>
-        <PitchDia>12.95</PitchDia>
-        <MinorDia>12.25</MinorDia>
+        <MajorDia>14.65</MajorDia>
+        <PitchDia>13.95</PitchDia>
+        <MinorDia>13.25</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T35</Class>
-        <MajorDia>14.35</MajorDia>
-        <PitchDia>13.65</PitchDia>
-        <MinorDia>12.95</MinorDia>
-        <TapDrill>12.95</TapDrill>
+        <MajorDia>15.35</MajorDia>
+        <PitchDia>14.65</PitchDia>
+        <MinorDia>13.95</MinorDia>
+        <TapDrill>13.95</TapDrill>
       </Thread>
     </Designation>
   </ThreadSize>
@@ -683,102 +692,105 @@
     </Designation>
   </ThreadSize>
   <ThreadSize>
-    <Size>18</Size>
+    <Size>17</Size>
     <Designation>
-      <ThreadDesignation>SSR18x2</ThreadDesignation>
-      <CTD>SSR18x2</CTD>
+      <ThreadDesignation>SSR17x2</ThreadDesignation>
+      <CTD>SSR17x2</CTD>
       <Pitch>2</Pitch>
       <Thread>
         <Gender>external</Gender>
         <Class>T10</Class>
-        <MajorDia>17.9</MajorDia>
-        <PitchDia>17.2</PitchDia>
-        <MinorDia>16.5</MinorDia>
+        <MajorDia>16.9</MajorDia>
+        <PitchDia>16.2</PitchDia>
+        <MinorDia>15.5</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T10</Class>
-        <MajorDia>18.1</MajorDia>
-        <PitchDia>17.4</PitchDia>
-        <MinorDia>16.7</MinorDia>
-        <TapDrill>16.7</TapDrill>
+        <MajorDia>17.1</MajorDia>
+        <PitchDia>16.4</PitchDia>
+        <MinorDia>15.7</MinorDia>
+        <TapDrill>15.7</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T15</Class>
-        <MajorDia>17.85</MajorDia>
-        <PitchDia>17.15</PitchDia>
-        <MinorDia>16.45</MinorDia>
+        <MajorDia>16.85</MajorDia>
+        <PitchDia>16.15</PitchDia>
+        <MinorDia>15.45</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T15</Class>
-        <MajorDia>18.15</MajorDia>
-        <PitchDia>17.45</PitchDia>
-        <MinorDia>16.75</MinorDia>
-        <TapDrill>16.75</TapDrill>
+        <MajorDia>17.15</MajorDia>
+        <PitchDia>16.45</PitchDia>
+        <MinorDia>15.75</MinorDia>
+        <TapDrill>15.75</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T20</Class>
-        <MajorDia>17.8</MajorDia>
-        <PitchDia>17.1</PitchDia>
-        <MinorDia>16.4</MinorDia>
+        <MajorDia>16.8</MajorDia>
+        <PitchDia>16.1</PitchDia>
+        <MinorDia>15.4</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T20</Class>
-        <MajorDia>18.2</MajorDia>
-        <PitchDia>17.5</PitchDia>
-        <MinorDia>16.8</MinorDia>
-        <TapDrill>16.8</TapDrill>
+        <MajorDia>17.2</MajorDia>
+        <PitchDia>16.5</PitchDia>
+        <MinorDia>15.8</MinorDia>
+        <TapDrill>15.8</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T25</Class>
-        <MajorDia>17.75</MajorDia>
-        <PitchDia>17.05</PitchDia>
-        <MinorDia>16.35</MinorDia>
+        <MajorDia>16.75</MajorDia>
+        <PitchDia>16.05</PitchDia>
+        <MinorDia>15.35</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T25</Class>
-        <MajorDia>18.25</MajorDia>
-        <PitchDia>17.55</PitchDia>
-        <MinorDia>16.85</MinorDia>
-        <TapDrill>16.85</TapDrill>
+        <MajorDia>17.25</MajorDia>
+        <PitchDia>16.55</PitchDia>
+        <MinorDia>15.85</MinorDia>
+        <TapDrill>15.85</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T30</Class>
-        <MajorDia>17.7</MajorDia>
-        <PitchDia>17</PitchDia>
-        <MinorDia>16.3</MinorDia>
+        <MajorDia>16.7</MajorDia>
+        <PitchDia>16</PitchDia>
+        <MinorDia>15.3</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T30</Class>
-        <MajorDia>18.3</MajorDia>
-        <PitchDia>17.6</PitchDia>
-        <MinorDia>16.9</MinorDia>
-        <TapDrill>16.9</TapDrill>
+        <MajorDia>17.3</MajorDia>
+        <PitchDia>16.6</PitchDia>
+        <MinorDia>15.9</MinorDia>
+        <TapDrill>15.9</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T35</Class>
-        <MajorDia>17.65</MajorDia>
-        <PitchDia>16.95</PitchDia>
-        <MinorDia>16.25</MinorDia>
+        <MajorDia>16.65</MajorDia>
+        <PitchDia>15.95</PitchDia>
+        <MinorDia>15.25</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T35</Class>
-        <MajorDia>18.35</MajorDia>
-        <PitchDia>17.65</PitchDia>
-        <MinorDia>16.95</MinorDia>
-        <TapDrill>16.95</TapDrill>
+        <MajorDia>17.35</MajorDia>
+        <PitchDia>16.65</PitchDia>
+        <MinorDia>15.95</MinorDia>
+        <TapDrill>15.95</TapDrill>
       </Thread>
     </Designation>
+  </ThreadSize>
+  <ThreadSize>
+    <Size>18</Size>
     <Designation>
       <ThreadDesignation>SSR18x2.5</ThreadDesignation>
       <CTD>SSR18x2.5</CTD>
@@ -872,6 +884,104 @@
         <PitchDia>17.48</PitchDia>
         <MinorDia>16.6</MinorDia>
         <TapDrill>16.6</TapDrill>
+      </Thread>
+    </Designation>
+  </ThreadSize>
+  <ThreadSize>
+    <Size>19</Size>
+    <Designation>
+      <ThreadDesignation>SSR19x2.5</ThreadDesignation>
+      <CTD>SSR19x2.5</CTD>
+      <Pitch>2.5</Pitch>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T10</Class>
+        <MajorDia>18.9</MajorDia>
+        <PitchDia>18.02</PitchDia>
+        <MinorDia>17.15</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T10</Class>
+        <MajorDia>19.1</MajorDia>
+        <PitchDia>18.23</PitchDia>
+        <MinorDia>17.35</MinorDia>
+        <TapDrill>17.35</TapDrill>
+      </Thread>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T15</Class>
+        <MajorDia>18.85</MajorDia>
+        <PitchDia>17.98</PitchDia>
+        <MinorDia>17.1</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T15</Class>
+        <MajorDia>19.15</MajorDia>
+        <PitchDia>18.27</PitchDia>
+        <MinorDia>17.4</MinorDia>
+        <TapDrill>17.4</TapDrill>
+      </Thread>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T20</Class>
+        <MajorDia>18.8</MajorDia>
+        <PitchDia>17.93</PitchDia>
+        <MinorDia>17.05</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T20</Class>
+        <MajorDia>19.2</MajorDia>
+        <PitchDia>18.32</PitchDia>
+        <MinorDia>17.45</MinorDia>
+        <TapDrill>17.45</TapDrill>
+      </Thread>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T25</Class>
+        <MajorDia>18.75</MajorDia>
+        <PitchDia>17.88</PitchDia>
+        <MinorDia>17</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T25</Class>
+        <MajorDia>19.25</MajorDia>
+        <PitchDia>18.38</PitchDia>
+        <MinorDia>17.5</MinorDia>
+        <TapDrill>17.5</TapDrill>
+      </Thread>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T30</Class>
+        <MajorDia>18.7</MajorDia>
+        <PitchDia>17.82</PitchDia>
+        <MinorDia>16.95</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T30</Class>
+        <MajorDia>19.3</MajorDia>
+        <PitchDia>18.43</PitchDia>
+        <MinorDia>17.55</MinorDia>
+        <TapDrill>17.55</TapDrill>
+      </Thread>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T35</Class>
+        <MajorDia>18.65</MajorDia>
+        <PitchDia>17.77</PitchDia>
+        <MinorDia>16.9</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T35</Class>
+        <MajorDia>19.35</MajorDia>
+        <PitchDia>18.48</PitchDia>
+        <MinorDia>17.6</MinorDia>
+        <TapDrill>17.6</TapDrill>
       </Thread>
     </Designation>
   </ThreadSize>
@@ -974,6 +1084,104 @@
     </Designation>
   </ThreadSize>
   <ThreadSize>
+    <Size>21</Size>
+    <Designation>
+      <ThreadDesignation>SSR21x2.5</ThreadDesignation>
+      <CTD>SSR21x2.5</CTD>
+      <Pitch>2.5</Pitch>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T10</Class>
+        <MajorDia>20.9</MajorDia>
+        <PitchDia>20.02</PitchDia>
+        <MinorDia>19.15</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T10</Class>
+        <MajorDia>21.1</MajorDia>
+        <PitchDia>20.23</PitchDia>
+        <MinorDia>19.35</MinorDia>
+        <TapDrill>19.35</TapDrill>
+      </Thread>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T15</Class>
+        <MajorDia>20.85</MajorDia>
+        <PitchDia>19.98</PitchDia>
+        <MinorDia>19.1</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T15</Class>
+        <MajorDia>21.15</MajorDia>
+        <PitchDia>20.27</PitchDia>
+        <MinorDia>19.4</MinorDia>
+        <TapDrill>19.4</TapDrill>
+      </Thread>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T20</Class>
+        <MajorDia>20.8</MajorDia>
+        <PitchDia>19.93</PitchDia>
+        <MinorDia>19.05</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T20</Class>
+        <MajorDia>21.2</MajorDia>
+        <PitchDia>20.32</PitchDia>
+        <MinorDia>19.45</MinorDia>
+        <TapDrill>19.45</TapDrill>
+      </Thread>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T25</Class>
+        <MajorDia>20.75</MajorDia>
+        <PitchDia>19.88</PitchDia>
+        <MinorDia>19</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T25</Class>
+        <MajorDia>21.25</MajorDia>
+        <PitchDia>20.38</PitchDia>
+        <MinorDia>19.5</MinorDia>
+        <TapDrill>19.5</TapDrill>
+      </Thread>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T30</Class>
+        <MajorDia>20.7</MajorDia>
+        <PitchDia>19.82</PitchDia>
+        <MinorDia>18.95</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T30</Class>
+        <MajorDia>21.3</MajorDia>
+        <PitchDia>20.43</PitchDia>
+        <MinorDia>19.55</MinorDia>
+        <TapDrill>19.55</TapDrill>
+      </Thread>
+      <Thread>
+        <Gender>external</Gender>
+        <Class>T35</Class>
+        <MajorDia>20.65</MajorDia>
+        <PitchDia>19.77</PitchDia>
+        <MinorDia>18.9</MinorDia>
+      </Thread>
+      <Thread>
+        <Gender>internal</Gender>
+        <Class>T35</Class>
+        <MajorDia>21.35</MajorDia>
+        <PitchDia>20.48</PitchDia>
+        <MinorDia>19.6</MinorDia>
+        <TapDrill>19.6</TapDrill>
+      </Thread>
+    </Designation>
+  </ThreadSize>
+  <ThreadSize>
     <Size>22</Size>
     <Designation>
       <ThreadDesignation>SSR22x2.5</ThreadDesignation>
@@ -1072,102 +1280,105 @@
     </Designation>
   </ThreadSize>
   <ThreadSize>
-    <Size>24</Size>
+    <Size>23</Size>
     <Designation>
-      <ThreadDesignation>SSR24x2.5</ThreadDesignation>
-      <CTD>SSR24x2.5</CTD>
+      <ThreadDesignation>SSR23x2.5</ThreadDesignation>
+      <CTD>SSR23x2.5</CTD>
       <Pitch>2.5</Pitch>
       <Thread>
         <Gender>external</Gender>
         <Class>T10</Class>
-        <MajorDia>23.9</MajorDia>
-        <PitchDia>23.02</PitchDia>
-        <MinorDia>22.15</MinorDia>
+        <MajorDia>22.9</MajorDia>
+        <PitchDia>22.02</PitchDia>
+        <MinorDia>21.15</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T10</Class>
-        <MajorDia>24.1</MajorDia>
-        <PitchDia>23.23</PitchDia>
-        <MinorDia>22.35</MinorDia>
-        <TapDrill>22.35</TapDrill>
+        <MajorDia>23.1</MajorDia>
+        <PitchDia>22.23</PitchDia>
+        <MinorDia>21.35</MinorDia>
+        <TapDrill>21.35</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T15</Class>
-        <MajorDia>23.85</MajorDia>
-        <PitchDia>22.98</PitchDia>
-        <MinorDia>22.1</MinorDia>
+        <MajorDia>22.85</MajorDia>
+        <PitchDia>21.98</PitchDia>
+        <MinorDia>21.1</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T15</Class>
-        <MajorDia>24.15</MajorDia>
-        <PitchDia>23.27</PitchDia>
-        <MinorDia>22.4</MinorDia>
-        <TapDrill>22.4</TapDrill>
+        <MajorDia>23.15</MajorDia>
+        <PitchDia>22.27</PitchDia>
+        <MinorDia>21.4</MinorDia>
+        <TapDrill>21.4</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T20</Class>
-        <MajorDia>23.8</MajorDia>
-        <PitchDia>22.93</PitchDia>
-        <MinorDia>22.05</MinorDia>
+        <MajorDia>22.8</MajorDia>
+        <PitchDia>21.93</PitchDia>
+        <MinorDia>21.05</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T20</Class>
-        <MajorDia>24.2</MajorDia>
-        <PitchDia>23.32</PitchDia>
-        <MinorDia>22.45</MinorDia>
-        <TapDrill>22.45</TapDrill>
+        <MajorDia>23.2</MajorDia>
+        <PitchDia>22.32</PitchDia>
+        <MinorDia>21.45</MinorDia>
+        <TapDrill>21.45</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T25</Class>
-        <MajorDia>23.75</MajorDia>
-        <PitchDia>22.88</PitchDia>
-        <MinorDia>22</MinorDia>
+        <MajorDia>22.75</MajorDia>
+        <PitchDia>21.88</PitchDia>
+        <MinorDia>21</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T25</Class>
-        <MajorDia>24.25</MajorDia>
-        <PitchDia>23.38</PitchDia>
-        <MinorDia>22.5</MinorDia>
-        <TapDrill>22.5</TapDrill>
+        <MajorDia>23.25</MajorDia>
+        <PitchDia>22.38</PitchDia>
+        <MinorDia>21.5</MinorDia>
+        <TapDrill>21.5</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T30</Class>
-        <MajorDia>23.7</MajorDia>
-        <PitchDia>22.82</PitchDia>
-        <MinorDia>21.95</MinorDia>
+        <MajorDia>22.7</MajorDia>
+        <PitchDia>21.82</PitchDia>
+        <MinorDia>20.95</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T30</Class>
-        <MajorDia>24.3</MajorDia>
-        <PitchDia>23.43</PitchDia>
-        <MinorDia>22.55</MinorDia>
-        <TapDrill>22.55</TapDrill>
+        <MajorDia>23.3</MajorDia>
+        <PitchDia>22.43</PitchDia>
+        <MinorDia>21.55</MinorDia>
+        <TapDrill>21.55</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>T35</Class>
-        <MajorDia>23.65</MajorDia>
-        <PitchDia>22.77</PitchDia>
-        <MinorDia>21.9</MinorDia>
+        <MajorDia>22.65</MajorDia>
+        <PitchDia>21.77</PitchDia>
+        <MinorDia>20.9</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>T35</Class>
-        <MajorDia>24.35</MajorDia>
-        <PitchDia>23.48</PitchDia>
-        <MinorDia>22.6</MinorDia>
-        <TapDrill>22.6</TapDrill>
+        <MajorDia>23.35</MajorDia>
+        <PitchDia>22.48</PitchDia>
+        <MinorDia>21.6</MinorDia>
+        <TapDrill>21.6</TapDrill>
       </Thread>
     </Designation>
+  </ThreadSize>
+  <ThreadSize>
+    <Size>24</Size>
     <Designation>
       <ThreadDesignation>SSR24x3</ThreadDesignation>
       <CTD>SSR24x3</CTD>
