@@ -97,6 +97,14 @@ class MultiStartMetric(ThreadProfile):
        - Each start is offset by 360°/starts (120° for triple-start)
        - Thread engages immediately and smoothly
 
+    4. SEGMENTED/INTERRUPTED THREADS NOT POSSIBLE VIA XML:
+       - Fusion 360 XML cannot create stop/start interruptions
+       - XML only defines geometry, not spatial distribution
+       - Thread feature always creates continuous spirals
+       - For segmented threads: Apply this XML, then manually edit in Fusion
+       - See: docs/SEGMENTED_THREADS_LIMITATION.md (why it's impossible)
+       - See: docs/MANUAL_SEGMENTED_THREADS_TUTORIAL.md (how to create manually)
+
     Applications:
     - Quick-action bottle/jar closures (1-2 turn open/close)
     - Lead screws for rapid linear motion

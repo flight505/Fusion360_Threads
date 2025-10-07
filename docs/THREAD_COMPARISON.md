@@ -381,7 +381,21 @@ H = Diameter × 0.15  # Horizontal-Flat
 1. **"Virtual" flat tops** - Ultra-shallow depth creates flat effect when horizontal
 2. **Diameter-based depth** - Decouple depth from pitch
 3. **Lead in `<Pitch>`** - Multi-start workaround for Fusion 360
-4. **Depth gradients** - Could create stop/start effect (future work)
+
+### Segmented/Interrupted Threads
+
+**⚠️ IMPORTANT:** True segmented or interrupted threads (e.g., triple-start with stop/start points) are **IMPOSSIBLE via XML alone**.
+
+**Why:** Fusion 360's XML only defines geometry (diameters, pitch), not spatial distribution. The Thread feature always creates continuous spirals.
+
+**Solution:** Manual workflow in Fusion 360:
+1. Apply continuous thread from our XML
+2. Use Split Body or Cut features to create interruptions
+3. Pattern cuts at desired angles (e.g., 120° for triple-start)
+
+**See:**
+- [SEGMENTED_THREADS_LIMITATION.md](SEGMENTED_THREADS_LIMITATION.md) - Technical explanation
+- [MANUAL_SEGMENTED_THREADS_TUTORIAL.md](MANUAL_SEGMENTED_THREADS_TUTORIAL.md) - Step-by-step guide
 
 ---
 
