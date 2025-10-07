@@ -15,75 +15,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>9.85</MajorDia>
-        <PitchDia>8.632</PitchDia>
-        <MinorDia>7.82</MinorDia>
+        <PitchDia>7.35</PitchDia>
+        <MinorDia>4.85</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>10.15</MajorDia>
-        <PitchDia>8.932</PitchDia>
-        <MinorDia>8.12</MinorDia>
+        <PitchDia>7.65</PitchDia>
+        <MinorDia>5.15</MinorDia>
         <TapDrill>8.125</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>9.8</MajorDia>
-        <PitchDia>8.582</PitchDia>
-        <MinorDia>7.77</MinorDia>
+        <PitchDia>7.3</PitchDia>
+        <MinorDia>4.8</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>10.2</MajorDia>
-        <PitchDia>8.982</PitchDia>
-        <MinorDia>8.17</MinorDia>
+        <PitchDia>7.7</PitchDia>
+        <MinorDia>5.2</MinorDia>
         <TapDrill>8.125</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>9.75</MajorDia>
-        <PitchDia>8.532</PitchDia>
-        <MinorDia>7.72</MinorDia>
+        <PitchDia>7.25</PitchDia>
+        <MinorDia>4.75</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>10.25</MajorDia>
-        <PitchDia>9.032</PitchDia>
-        <MinorDia>8.22</MinorDia>
+        <PitchDia>7.75</PitchDia>
+        <MinorDia>5.25</MinorDia>
         <TapDrill>8.125</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>9.7</MajorDia>
-        <PitchDia>8.482</PitchDia>
-        <MinorDia>7.67</MinorDia>
+        <PitchDia>7.2</PitchDia>
+        <MinorDia>4.7</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>10.3</MajorDia>
-        <PitchDia>9.082</PitchDia>
-        <MinorDia>8.27</MinorDia>
+        <PitchDia>7.8</PitchDia>
+        <MinorDia>5.3</MinorDia>
         <TapDrill>8.125</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>9.6</MajorDia>
-        <PitchDia>8.382</PitchDia>
-        <MinorDia>7.57</MinorDia>
+        <PitchDia>7.1</PitchDia>
+        <MinorDia>4.6</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>10.4</MajorDia>
-        <PitchDia>9.182</PitchDia>
-        <MinorDia>8.37</MinorDia>
+        <PitchDia>7.9</PitchDia>
+        <MinorDia>5.4</MinorDia>
         <TapDrill>8.125</TapDrill>
       </Thread>
     </Designation>
@@ -98,75 +98,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>10.85</MajorDia>
-        <PitchDia>9.389</PitchDia>
-        <MinorDia>8.414</MinorDia>
+        <PitchDia>8.1</PitchDia>
+        <MinorDia>5.35</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>11.15</MajorDia>
-        <PitchDia>9.689</PitchDia>
-        <MinorDia>8.714</MinorDia>
+        <PitchDia>8.4</PitchDia>
+        <MinorDia>5.65</MinorDia>
         <TapDrill>8.75</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>10.8</MajorDia>
-        <PitchDia>9.339</PitchDia>
-        <MinorDia>8.364</MinorDia>
+        <PitchDia>8.05</PitchDia>
+        <MinorDia>5.3</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>11.2</MajorDia>
-        <PitchDia>9.739</PitchDia>
-        <MinorDia>8.764</MinorDia>
+        <PitchDia>8.45</PitchDia>
+        <MinorDia>5.7</MinorDia>
         <TapDrill>8.75</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>10.75</MajorDia>
-        <PitchDia>9.289</PitchDia>
-        <MinorDia>8.314</MinorDia>
+        <PitchDia>8</PitchDia>
+        <MinorDia>5.25</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>11.25</MajorDia>
-        <PitchDia>9.789</PitchDia>
-        <MinorDia>8.814</MinorDia>
+        <PitchDia>8.5</PitchDia>
+        <MinorDia>5.75</MinorDia>
         <TapDrill>8.75</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>10.7</MajorDia>
-        <PitchDia>9.239</PitchDia>
-        <MinorDia>8.264</MinorDia>
+        <PitchDia>7.95</PitchDia>
+        <MinorDia>5.2</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>11.3</MajorDia>
-        <PitchDia>9.839</PitchDia>
-        <MinorDia>8.864</MinorDia>
+        <PitchDia>8.55</PitchDia>
+        <MinorDia>5.8</MinorDia>
         <TapDrill>8.75</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>10.6</MajorDia>
-        <PitchDia>9.139</PitchDia>
-        <MinorDia>8.164</MinorDia>
+        <PitchDia>7.85</PitchDia>
+        <MinorDia>5.1</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>11.4</MajorDia>
-        <PitchDia>9.939</PitchDia>
-        <MinorDia>8.964</MinorDia>
+        <PitchDia>8.65</PitchDia>
+        <MinorDia>5.9</MinorDia>
         <TapDrill>8.75</TapDrill>
       </Thread>
     </Designation>
@@ -181,75 +181,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>11.85</MajorDia>
-        <PitchDia>10.15</PitchDia>
-        <MinorDia>9.008</MinorDia>
+        <PitchDia>8.85</PitchDia>
+        <MinorDia>5.85</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>12.15</MajorDia>
-        <PitchDia>10.45</PitchDia>
-        <MinorDia>9.308</MinorDia>
+        <PitchDia>9.15</PitchDia>
+        <MinorDia>6.15</MinorDia>
         <TapDrill>9.375</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>11.8</MajorDia>
-        <PitchDia>10.1</PitchDia>
-        <MinorDia>8.958</MinorDia>
+        <PitchDia>8.8</PitchDia>
+        <MinorDia>5.8</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>12.2</MajorDia>
-        <PitchDia>10.5</PitchDia>
-        <MinorDia>9.358</MinorDia>
+        <PitchDia>9.2</PitchDia>
+        <MinorDia>6.2</MinorDia>
         <TapDrill>9.375</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>11.75</MajorDia>
-        <PitchDia>10.05</PitchDia>
-        <MinorDia>8.908</MinorDia>
+        <PitchDia>8.75</PitchDia>
+        <MinorDia>5.75</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>12.25</MajorDia>
-        <PitchDia>10.55</PitchDia>
-        <MinorDia>9.408</MinorDia>
+        <PitchDia>9.25</PitchDia>
+        <MinorDia>6.25</MinorDia>
         <TapDrill>9.375</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>11.7</MajorDia>
-        <PitchDia>9.995</PitchDia>
-        <MinorDia>8.858</MinorDia>
+        <PitchDia>8.7</PitchDia>
+        <MinorDia>5.7</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>12.3</MajorDia>
-        <PitchDia>10.6</PitchDia>
-        <MinorDia>9.458</MinorDia>
+        <PitchDia>9.3</PitchDia>
+        <MinorDia>6.3</MinorDia>
         <TapDrill>9.375</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>11.6</MajorDia>
-        <PitchDia>9.895</PitchDia>
-        <MinorDia>8.758</MinorDia>
+        <PitchDia>8.6</PitchDia>
+        <MinorDia>5.6</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>12.4</MajorDia>
-        <PitchDia>10.7</PitchDia>
-        <MinorDia>9.558</MinorDia>
+        <PitchDia>9.4</PitchDia>
+        <MinorDia>6.4</MinorDia>
         <TapDrill>9.375</TapDrill>
       </Thread>
     </Designation>
@@ -264,75 +264,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>12.85</MajorDia>
-        <PitchDia>11.15</PitchDia>
-        <MinorDia>10.01</MinorDia>
+        <PitchDia>9.6</PitchDia>
+        <MinorDia>6.35</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>13.15</MajorDia>
-        <PitchDia>11.45</PitchDia>
-        <MinorDia>10.31</MinorDia>
+        <PitchDia>9.9</PitchDia>
+        <MinorDia>6.65</MinorDia>
         <TapDrill>10.38</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>12.8</MajorDia>
-        <PitchDia>11.1</PitchDia>
-        <MinorDia>9.958</MinorDia>
+        <PitchDia>9.55</PitchDia>
+        <MinorDia>6.3</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>13.2</MajorDia>
-        <PitchDia>11.5</PitchDia>
-        <MinorDia>10.36</MinorDia>
+        <PitchDia>9.95</PitchDia>
+        <MinorDia>6.7</MinorDia>
         <TapDrill>10.38</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>12.75</MajorDia>
-        <PitchDia>11.05</PitchDia>
-        <MinorDia>9.908</MinorDia>
+        <PitchDia>9.5</PitchDia>
+        <MinorDia>6.25</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>13.25</MajorDia>
-        <PitchDia>11.55</PitchDia>
-        <MinorDia>10.41</MinorDia>
+        <PitchDia>10</PitchDia>
+        <MinorDia>6.75</MinorDia>
         <TapDrill>10.38</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>12.7</MajorDia>
-        <PitchDia>11</PitchDia>
-        <MinorDia>9.858</MinorDia>
+        <PitchDia>9.45</PitchDia>
+        <MinorDia>6.2</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>13.3</MajorDia>
-        <PitchDia>11.6</PitchDia>
-        <MinorDia>10.46</MinorDia>
+        <PitchDia>10.05</PitchDia>
+        <MinorDia>6.8</MinorDia>
         <TapDrill>10.38</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>12.6</MajorDia>
-        <PitchDia>10.9</PitchDia>
-        <MinorDia>9.758</MinorDia>
+        <PitchDia>9.35</PitchDia>
+        <MinorDia>6.1</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>13.4</MajorDia>
-        <PitchDia>11.7</PitchDia>
-        <MinorDia>10.56</MinorDia>
+        <PitchDia>10.15</PitchDia>
+        <MinorDia>6.9</MinorDia>
         <TapDrill>10.38</TapDrill>
       </Thread>
     </Designation>
@@ -347,75 +347,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>13.85</MajorDia>
-        <PitchDia>11.9</PitchDia>
-        <MinorDia>10.6</MinorDia>
+        <PitchDia>10.35</PitchDia>
+        <MinorDia>6.85</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>14.15</MajorDia>
-        <PitchDia>12.2</PitchDia>
-        <MinorDia>10.9</MinorDia>
+        <PitchDia>10.65</PitchDia>
+        <MinorDia>7.15</MinorDia>
         <TapDrill>11</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>13.8</MajorDia>
-        <PitchDia>11.85</PitchDia>
-        <MinorDia>10.55</MinorDia>
+        <PitchDia>10.3</PitchDia>
+        <MinorDia>6.8</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>14.2</MajorDia>
-        <PitchDia>12.25</PitchDia>
-        <MinorDia>10.95</MinorDia>
+        <PitchDia>10.7</PitchDia>
+        <MinorDia>7.2</MinorDia>
         <TapDrill>11</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>13.75</MajorDia>
-        <PitchDia>11.8</PitchDia>
-        <MinorDia>10.5</MinorDia>
+        <PitchDia>10.25</PitchDia>
+        <MinorDia>6.75</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>14.25</MajorDia>
-        <PitchDia>12.3</PitchDia>
-        <MinorDia>11</MinorDia>
+        <PitchDia>10.75</PitchDia>
+        <MinorDia>7.25</MinorDia>
         <TapDrill>11</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>13.7</MajorDia>
-        <PitchDia>11.75</PitchDia>
-        <MinorDia>10.45</MinorDia>
+        <PitchDia>10.2</PitchDia>
+        <MinorDia>6.7</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>14.3</MajorDia>
-        <PitchDia>12.35</PitchDia>
-        <MinorDia>11.05</MinorDia>
+        <PitchDia>10.8</PitchDia>
+        <MinorDia>7.3</MinorDia>
         <TapDrill>11</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>13.6</MajorDia>
-        <PitchDia>11.65</PitchDia>
-        <MinorDia>10.35</MinorDia>
+        <PitchDia>10.1</PitchDia>
+        <MinorDia>6.6</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>14.4</MajorDia>
-        <PitchDia>12.45</PitchDia>
-        <MinorDia>11.15</MinorDia>
+        <PitchDia>10.9</PitchDia>
+        <MinorDia>7.4</MinorDia>
         <TapDrill>11</TapDrill>
       </Thread>
     </Designation>
@@ -430,75 +430,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>14.85</MajorDia>
-        <PitchDia>12.9</PitchDia>
-        <MinorDia>11.6</MinorDia>
+        <PitchDia>11.1</PitchDia>
+        <MinorDia>7.35</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>15.15</MajorDia>
-        <PitchDia>13.2</PitchDia>
-        <MinorDia>11.9</MinorDia>
+        <PitchDia>11.4</PitchDia>
+        <MinorDia>7.65</MinorDia>
         <TapDrill>12</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>14.8</MajorDia>
-        <PitchDia>12.85</PitchDia>
-        <MinorDia>11.55</MinorDia>
+        <PitchDia>11.05</PitchDia>
+        <MinorDia>7.3</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>15.2</MajorDia>
-        <PitchDia>13.25</PitchDia>
-        <MinorDia>11.95</MinorDia>
+        <PitchDia>11.45</PitchDia>
+        <MinorDia>7.7</MinorDia>
         <TapDrill>12</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>14.75</MajorDia>
-        <PitchDia>12.8</PitchDia>
-        <MinorDia>11.5</MinorDia>
+        <PitchDia>11</PitchDia>
+        <MinorDia>7.25</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>15.25</MajorDia>
-        <PitchDia>13.3</PitchDia>
-        <MinorDia>12</MinorDia>
+        <PitchDia>11.5</PitchDia>
+        <MinorDia>7.75</MinorDia>
         <TapDrill>12</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>14.7</MajorDia>
-        <PitchDia>12.75</PitchDia>
-        <MinorDia>11.45</MinorDia>
+        <PitchDia>10.95</PitchDia>
+        <MinorDia>7.2</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>15.3</MajorDia>
-        <PitchDia>13.35</PitchDia>
-        <MinorDia>12.05</MinorDia>
+        <PitchDia>11.55</PitchDia>
+        <MinorDia>7.8</MinorDia>
         <TapDrill>12</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>14.6</MajorDia>
-        <PitchDia>12.65</PitchDia>
-        <MinorDia>11.35</MinorDia>
+        <PitchDia>10.85</PitchDia>
+        <MinorDia>7.1</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>15.4</MajorDia>
-        <PitchDia>13.45</PitchDia>
-        <MinorDia>12.15</MinorDia>
+        <PitchDia>11.65</PitchDia>
+        <MinorDia>7.9</MinorDia>
         <TapDrill>12</TapDrill>
       </Thread>
     </Designation>
@@ -513,75 +513,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>15.85</MajorDia>
-        <PitchDia>13.9</PitchDia>
-        <MinorDia>12.6</MinorDia>
+        <PitchDia>11.85</PitchDia>
+        <MinorDia>7.85</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>16.15</MajorDia>
-        <PitchDia>14.2</PitchDia>
-        <MinorDia>12.9</MinorDia>
+        <PitchDia>12.15</PitchDia>
+        <MinorDia>8.15</MinorDia>
         <TapDrill>13</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>15.8</MajorDia>
-        <PitchDia>13.85</PitchDia>
-        <MinorDia>12.55</MinorDia>
+        <PitchDia>11.8</PitchDia>
+        <MinorDia>7.8</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>16.2</MajorDia>
-        <PitchDia>14.25</PitchDia>
-        <MinorDia>12.95</MinorDia>
+        <PitchDia>12.2</PitchDia>
+        <MinorDia>8.2</MinorDia>
         <TapDrill>13</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>15.75</MajorDia>
-        <PitchDia>13.8</PitchDia>
-        <MinorDia>12.5</MinorDia>
+        <PitchDia>11.75</PitchDia>
+        <MinorDia>7.75</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>16.25</MajorDia>
-        <PitchDia>14.3</PitchDia>
-        <MinorDia>13</MinorDia>
+        <PitchDia>12.25</PitchDia>
+        <MinorDia>8.25</MinorDia>
         <TapDrill>13</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>15.7</MajorDia>
-        <PitchDia>13.75</PitchDia>
-        <MinorDia>12.45</MinorDia>
+        <PitchDia>11.7</PitchDia>
+        <MinorDia>7.7</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>16.3</MajorDia>
-        <PitchDia>14.35</PitchDia>
-        <MinorDia>13.05</MinorDia>
+        <PitchDia>12.3</PitchDia>
+        <MinorDia>8.3</MinorDia>
         <TapDrill>13</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>15.6</MajorDia>
-        <PitchDia>13.65</PitchDia>
-        <MinorDia>12.35</MinorDia>
+        <PitchDia>11.6</PitchDia>
+        <MinorDia>7.6</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>16.4</MajorDia>
-        <PitchDia>14.45</PitchDia>
-        <MinorDia>13.15</MinorDia>
+        <PitchDia>12.4</PitchDia>
+        <MinorDia>8.4</MinorDia>
         <TapDrill>13</TapDrill>
       </Thread>
     </Designation>
@@ -596,75 +596,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>16.85</MajorDia>
-        <PitchDia>14.9</PitchDia>
-        <MinorDia>13.6</MinorDia>
+        <PitchDia>12.6</PitchDia>
+        <MinorDia>8.35</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>17.15</MajorDia>
-        <PitchDia>15.2</PitchDia>
-        <MinorDia>13.9</MinorDia>
+        <PitchDia>12.9</PitchDia>
+        <MinorDia>8.65</MinorDia>
         <TapDrill>14</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>16.8</MajorDia>
-        <PitchDia>14.85</PitchDia>
-        <MinorDia>13.55</MinorDia>
+        <PitchDia>12.55</PitchDia>
+        <MinorDia>8.3</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>17.2</MajorDia>
-        <PitchDia>15.25</PitchDia>
-        <MinorDia>13.95</MinorDia>
+        <PitchDia>12.95</PitchDia>
+        <MinorDia>8.7</MinorDia>
         <TapDrill>14</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>16.75</MajorDia>
-        <PitchDia>14.8</PitchDia>
-        <MinorDia>13.5</MinorDia>
+        <PitchDia>12.5</PitchDia>
+        <MinorDia>8.25</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>17.25</MajorDia>
-        <PitchDia>15.3</PitchDia>
-        <MinorDia>14</MinorDia>
+        <PitchDia>13</PitchDia>
+        <MinorDia>8.75</MinorDia>
         <TapDrill>14</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>16.7</MajorDia>
-        <PitchDia>14.75</PitchDia>
-        <MinorDia>13.45</MinorDia>
+        <PitchDia>12.45</PitchDia>
+        <MinorDia>8.2</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>17.3</MajorDia>
-        <PitchDia>15.35</PitchDia>
-        <MinorDia>14.05</MinorDia>
+        <PitchDia>13.05</PitchDia>
+        <MinorDia>8.8</MinorDia>
         <TapDrill>14</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>16.6</MajorDia>
-        <PitchDia>14.65</PitchDia>
-        <MinorDia>13.35</MinorDia>
+        <PitchDia>12.35</PitchDia>
+        <MinorDia>8.1</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>17.4</MajorDia>
-        <PitchDia>15.45</PitchDia>
-        <MinorDia>14.15</MinorDia>
+        <PitchDia>13.15</PitchDia>
+        <MinorDia>8.9</MinorDia>
         <TapDrill>14</TapDrill>
       </Thread>
     </Designation>
@@ -679,75 +679,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>17.85</MajorDia>
-        <PitchDia>15.41</PitchDia>
-        <MinorDia>13.79</MinorDia>
+        <PitchDia>13.35</PitchDia>
+        <MinorDia>8.85</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>18.15</MajorDia>
-        <PitchDia>15.71</PitchDia>
-        <MinorDia>14.09</MinorDia>
+        <PitchDia>13.65</PitchDia>
+        <MinorDia>9.15</MinorDia>
         <TapDrill>14.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>17.8</MajorDia>
-        <PitchDia>15.36</PitchDia>
-        <MinorDia>13.74</MinorDia>
+        <PitchDia>13.3</PitchDia>
+        <MinorDia>8.8</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>18.2</MajorDia>
-        <PitchDia>15.76</PitchDia>
-        <MinorDia>14.14</MinorDia>
+        <PitchDia>13.7</PitchDia>
+        <MinorDia>9.2</MinorDia>
         <TapDrill>14.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>17.75</MajorDia>
-        <PitchDia>15.31</PitchDia>
-        <MinorDia>13.69</MinorDia>
+        <PitchDia>13.25</PitchDia>
+        <MinorDia>8.75</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>18.25</MajorDia>
-        <PitchDia>15.81</PitchDia>
-        <MinorDia>14.19</MinorDia>
+        <PitchDia>13.75</PitchDia>
+        <MinorDia>9.25</MinorDia>
         <TapDrill>14.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>17.7</MajorDia>
-        <PitchDia>15.26</PitchDia>
-        <MinorDia>13.64</MinorDia>
+        <PitchDia>13.2</PitchDia>
+        <MinorDia>8.7</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>18.3</MajorDia>
-        <PitchDia>15.86</PitchDia>
-        <MinorDia>14.24</MinorDia>
+        <PitchDia>13.8</PitchDia>
+        <MinorDia>9.3</MinorDia>
         <TapDrill>14.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>17.6</MajorDia>
-        <PitchDia>15.16</PitchDia>
-        <MinorDia>13.54</MinorDia>
+        <PitchDia>13.1</PitchDia>
+        <MinorDia>8.6</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>18.4</MajorDia>
-        <PitchDia>15.96</PitchDia>
-        <MinorDia>14.34</MinorDia>
+        <PitchDia>13.9</PitchDia>
+        <MinorDia>9.4</MinorDia>
         <TapDrill>14.25</TapDrill>
       </Thread>
     </Designation>
@@ -762,75 +762,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>18.85</MajorDia>
-        <PitchDia>16.41</PitchDia>
-        <MinorDia>14.79</MinorDia>
+        <PitchDia>14.1</PitchDia>
+        <MinorDia>9.35</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>19.15</MajorDia>
-        <PitchDia>16.71</PitchDia>
-        <MinorDia>15.09</MinorDia>
+        <PitchDia>14.4</PitchDia>
+        <MinorDia>9.65</MinorDia>
         <TapDrill>15.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>18.8</MajorDia>
-        <PitchDia>16.36</PitchDia>
-        <MinorDia>14.74</MinorDia>
+        <PitchDia>14.05</PitchDia>
+        <MinorDia>9.3</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>19.2</MajorDia>
-        <PitchDia>16.76</PitchDia>
-        <MinorDia>15.14</MinorDia>
+        <PitchDia>14.45</PitchDia>
+        <MinorDia>9.7</MinorDia>
         <TapDrill>15.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>18.75</MajorDia>
-        <PitchDia>16.31</PitchDia>
-        <MinorDia>14.69</MinorDia>
+        <PitchDia>14</PitchDia>
+        <MinorDia>9.25</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>19.25</MajorDia>
-        <PitchDia>16.81</PitchDia>
-        <MinorDia>15.19</MinorDia>
+        <PitchDia>14.5</PitchDia>
+        <MinorDia>9.75</MinorDia>
         <TapDrill>15.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>18.7</MajorDia>
-        <PitchDia>16.26</PitchDia>
-        <MinorDia>14.64</MinorDia>
+        <PitchDia>13.95</PitchDia>
+        <MinorDia>9.2</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>19.3</MajorDia>
-        <PitchDia>16.86</PitchDia>
-        <MinorDia>15.24</MinorDia>
+        <PitchDia>14.55</PitchDia>
+        <MinorDia>9.8</MinorDia>
         <TapDrill>15.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>18.6</MajorDia>
-        <PitchDia>16.16</PitchDia>
-        <MinorDia>14.54</MinorDia>
+        <PitchDia>13.85</PitchDia>
+        <MinorDia>9.1</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>19.4</MajorDia>
-        <PitchDia>16.96</PitchDia>
-        <MinorDia>15.34</MinorDia>
+        <PitchDia>14.65</PitchDia>
+        <MinorDia>9.9</MinorDia>
         <TapDrill>15.25</TapDrill>
       </Thread>
     </Designation>
@@ -845,75 +845,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>19.85</MajorDia>
-        <PitchDia>17.41</PitchDia>
-        <MinorDia>15.79</MinorDia>
+        <PitchDia>14.85</PitchDia>
+        <MinorDia>9.85</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>20.15</MajorDia>
-        <PitchDia>17.71</PitchDia>
-        <MinorDia>16.09</MinorDia>
+        <PitchDia>15.15</PitchDia>
+        <MinorDia>10.15</MinorDia>
         <TapDrill>16.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>19.8</MajorDia>
-        <PitchDia>17.36</PitchDia>
-        <MinorDia>15.74</MinorDia>
+        <PitchDia>14.8</PitchDia>
+        <MinorDia>9.8</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>20.2</MajorDia>
-        <PitchDia>17.76</PitchDia>
-        <MinorDia>16.14</MinorDia>
+        <PitchDia>15.2</PitchDia>
+        <MinorDia>10.2</MinorDia>
         <TapDrill>16.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>19.75</MajorDia>
-        <PitchDia>17.31</PitchDia>
-        <MinorDia>15.69</MinorDia>
+        <PitchDia>14.75</PitchDia>
+        <MinorDia>9.75</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>20.25</MajorDia>
-        <PitchDia>17.81</PitchDia>
-        <MinorDia>16.19</MinorDia>
+        <PitchDia>15.25</PitchDia>
+        <MinorDia>10.25</MinorDia>
         <TapDrill>16.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>19.7</MajorDia>
-        <PitchDia>17.26</PitchDia>
-        <MinorDia>15.64</MinorDia>
+        <PitchDia>14.7</PitchDia>
+        <MinorDia>9.7</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>20.3</MajorDia>
-        <PitchDia>17.86</PitchDia>
-        <MinorDia>16.24</MinorDia>
+        <PitchDia>15.3</PitchDia>
+        <MinorDia>10.3</MinorDia>
         <TapDrill>16.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>19.6</MajorDia>
-        <PitchDia>17.16</PitchDia>
-        <MinorDia>15.54</MinorDia>
+        <PitchDia>14.6</PitchDia>
+        <MinorDia>9.6</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>20.4</MajorDia>
-        <PitchDia>17.96</PitchDia>
-        <MinorDia>16.34</MinorDia>
+        <PitchDia>15.4</PitchDia>
+        <MinorDia>10.4</MinorDia>
         <TapDrill>16.25</TapDrill>
       </Thread>
     </Designation>
@@ -928,75 +928,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>20.85</MajorDia>
-        <PitchDia>18.41</PitchDia>
-        <MinorDia>16.79</MinorDia>
+        <PitchDia>15.6</PitchDia>
+        <MinorDia>10.35</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>21.15</MajorDia>
-        <PitchDia>18.71</PitchDia>
-        <MinorDia>17.09</MinorDia>
+        <PitchDia>15.9</PitchDia>
+        <MinorDia>10.65</MinorDia>
         <TapDrill>17.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>20.8</MajorDia>
-        <PitchDia>18.36</PitchDia>
-        <MinorDia>16.74</MinorDia>
+        <PitchDia>15.55</PitchDia>
+        <MinorDia>10.3</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>21.2</MajorDia>
-        <PitchDia>18.76</PitchDia>
-        <MinorDia>17.14</MinorDia>
+        <PitchDia>15.95</PitchDia>
+        <MinorDia>10.7</MinorDia>
         <TapDrill>17.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>20.75</MajorDia>
-        <PitchDia>18.31</PitchDia>
-        <MinorDia>16.69</MinorDia>
+        <PitchDia>15.5</PitchDia>
+        <MinorDia>10.25</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>21.25</MajorDia>
-        <PitchDia>18.81</PitchDia>
-        <MinorDia>17.19</MinorDia>
+        <PitchDia>16</PitchDia>
+        <MinorDia>10.75</MinorDia>
         <TapDrill>17.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>20.7</MajorDia>
-        <PitchDia>18.26</PitchDia>
-        <MinorDia>16.64</MinorDia>
+        <PitchDia>15.45</PitchDia>
+        <MinorDia>10.2</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>21.3</MajorDia>
-        <PitchDia>18.86</PitchDia>
-        <MinorDia>17.24</MinorDia>
+        <PitchDia>16.05</PitchDia>
+        <MinorDia>10.8</MinorDia>
         <TapDrill>17.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>20.6</MajorDia>
-        <PitchDia>18.16</PitchDia>
-        <MinorDia>16.54</MinorDia>
+        <PitchDia>15.35</PitchDia>
+        <MinorDia>10.1</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>21.4</MajorDia>
-        <PitchDia>18.96</PitchDia>
-        <MinorDia>17.34</MinorDia>
+        <PitchDia>16.15</PitchDia>
+        <MinorDia>10.9</MinorDia>
         <TapDrill>17.25</TapDrill>
       </Thread>
     </Designation>
@@ -1011,75 +1011,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>21.85</MajorDia>
-        <PitchDia>19.41</PitchDia>
-        <MinorDia>17.79</MinorDia>
+        <PitchDia>16.35</PitchDia>
+        <MinorDia>10.85</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>22.15</MajorDia>
-        <PitchDia>19.71</PitchDia>
-        <MinorDia>18.09</MinorDia>
+        <PitchDia>16.65</PitchDia>
+        <MinorDia>11.15</MinorDia>
         <TapDrill>18.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>21.8</MajorDia>
-        <PitchDia>19.36</PitchDia>
-        <MinorDia>17.74</MinorDia>
+        <PitchDia>16.3</PitchDia>
+        <MinorDia>10.8</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>22.2</MajorDia>
-        <PitchDia>19.76</PitchDia>
-        <MinorDia>18.14</MinorDia>
+        <PitchDia>16.7</PitchDia>
+        <MinorDia>11.2</MinorDia>
         <TapDrill>18.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>21.75</MajorDia>
-        <PitchDia>19.31</PitchDia>
-        <MinorDia>17.69</MinorDia>
+        <PitchDia>16.25</PitchDia>
+        <MinorDia>10.75</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>22.25</MajorDia>
-        <PitchDia>19.81</PitchDia>
-        <MinorDia>18.19</MinorDia>
+        <PitchDia>16.75</PitchDia>
+        <MinorDia>11.25</MinorDia>
         <TapDrill>18.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>21.7</MajorDia>
-        <PitchDia>19.26</PitchDia>
-        <MinorDia>17.64</MinorDia>
+        <PitchDia>16.2</PitchDia>
+        <MinorDia>10.7</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>22.3</MajorDia>
-        <PitchDia>19.86</PitchDia>
-        <MinorDia>18.24</MinorDia>
+        <PitchDia>16.8</PitchDia>
+        <MinorDia>11.3</MinorDia>
         <TapDrill>18.25</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>21.6</MajorDia>
-        <PitchDia>19.16</PitchDia>
-        <MinorDia>17.54</MinorDia>
+        <PitchDia>16.1</PitchDia>
+        <MinorDia>10.6</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>22.4</MajorDia>
-        <PitchDia>19.96</PitchDia>
-        <MinorDia>18.34</MinorDia>
+        <PitchDia>16.9</PitchDia>
+        <MinorDia>11.4</MinorDia>
         <TapDrill>18.25</TapDrill>
       </Thread>
     </Designation>
@@ -1094,75 +1094,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>22.85</MajorDia>
-        <PitchDia>19.93</PitchDia>
-        <MinorDia>17.98</MinorDia>
+        <PitchDia>17.1</PitchDia>
+        <MinorDia>11.35</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>23.15</MajorDia>
-        <PitchDia>20.23</PitchDia>
-        <MinorDia>18.28</MinorDia>
+        <PitchDia>17.4</PitchDia>
+        <MinorDia>11.65</MinorDia>
         <TapDrill>18.5</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>22.8</MajorDia>
-        <PitchDia>19.88</PitchDia>
-        <MinorDia>17.93</MinorDia>
+        <PitchDia>17.05</PitchDia>
+        <MinorDia>11.3</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>23.2</MajorDia>
-        <PitchDia>20.28</PitchDia>
-        <MinorDia>18.33</MinorDia>
+        <PitchDia>17.45</PitchDia>
+        <MinorDia>11.7</MinorDia>
         <TapDrill>18.5</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>22.75</MajorDia>
-        <PitchDia>19.83</PitchDia>
-        <MinorDia>17.88</MinorDia>
+        <PitchDia>17</PitchDia>
+        <MinorDia>11.25</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>23.25</MajorDia>
-        <PitchDia>20.33</PitchDia>
-        <MinorDia>18.38</MinorDia>
+        <PitchDia>17.5</PitchDia>
+        <MinorDia>11.75</MinorDia>
         <TapDrill>18.5</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>22.7</MajorDia>
-        <PitchDia>19.78</PitchDia>
-        <MinorDia>17.83</MinorDia>
+        <PitchDia>16.95</PitchDia>
+        <MinorDia>11.2</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>23.3</MajorDia>
-        <PitchDia>20.38</PitchDia>
-        <MinorDia>18.43</MinorDia>
+        <PitchDia>17.55</PitchDia>
+        <MinorDia>11.8</MinorDia>
         <TapDrill>18.5</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>22.6</MajorDia>
-        <PitchDia>19.68</PitchDia>
-        <MinorDia>17.73</MinorDia>
+        <PitchDia>16.85</PitchDia>
+        <MinorDia>11.1</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>23.4</MajorDia>
-        <PitchDia>20.48</PitchDia>
-        <MinorDia>18.53</MinorDia>
+        <PitchDia>17.65</PitchDia>
+        <MinorDia>11.9</MinorDia>
         <TapDrill>18.5</TapDrill>
       </Thread>
     </Designation>
@@ -1177,75 +1177,75 @@
         <Gender>external</Gender>
         <Class>V15</Class>
         <MajorDia>23.85</MajorDia>
-        <PitchDia>20.93</PitchDia>
-        <MinorDia>18.98</MinorDia>
+        <PitchDia>17.85</PitchDia>
+        <MinorDia>11.85</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V15</Class>
         <MajorDia>24.15</MajorDia>
-        <PitchDia>21.23</PitchDia>
-        <MinorDia>19.28</MinorDia>
+        <PitchDia>18.15</PitchDia>
+        <MinorDia>12.15</MinorDia>
         <TapDrill>19.5</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V20</Class>
         <MajorDia>23.8</MajorDia>
-        <PitchDia>20.88</PitchDia>
-        <MinorDia>18.93</MinorDia>
+        <PitchDia>17.8</PitchDia>
+        <MinorDia>11.8</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V20</Class>
         <MajorDia>24.2</MajorDia>
-        <PitchDia>21.28</PitchDia>
-        <MinorDia>19.33</MinorDia>
+        <PitchDia>18.2</PitchDia>
+        <MinorDia>12.2</MinorDia>
         <TapDrill>19.5</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V25</Class>
         <MajorDia>23.75</MajorDia>
-        <PitchDia>20.83</PitchDia>
-        <MinorDia>18.88</MinorDia>
+        <PitchDia>17.75</PitchDia>
+        <MinorDia>11.75</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V25</Class>
         <MajorDia>24.25</MajorDia>
-        <PitchDia>21.33</PitchDia>
-        <MinorDia>19.38</MinorDia>
+        <PitchDia>18.25</PitchDia>
+        <MinorDia>12.25</MinorDia>
         <TapDrill>19.5</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V30</Class>
         <MajorDia>23.7</MajorDia>
-        <PitchDia>20.78</PitchDia>
-        <MinorDia>18.83</MinorDia>
+        <PitchDia>17.7</PitchDia>
+        <MinorDia>11.7</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V30</Class>
         <MajorDia>24.3</MajorDia>
-        <PitchDia>21.38</PitchDia>
-        <MinorDia>19.43</MinorDia>
+        <PitchDia>18.3</PitchDia>
+        <MinorDia>12.3</MinorDia>
         <TapDrill>19.5</TapDrill>
       </Thread>
       <Thread>
         <Gender>external</Gender>
         <Class>V40</Class>
         <MajorDia>23.6</MajorDia>
-        <PitchDia>20.68</PitchDia>
-        <MinorDia>18.73</MinorDia>
+        <PitchDia>17.6</PitchDia>
+        <MinorDia>11.6</MinorDia>
       </Thread>
       <Thread>
         <Gender>internal</Gender>
         <Class>V40</Class>
         <MajorDia>24.4</MajorDia>
-        <PitchDia>21.48</PitchDia>
-        <MinorDia>19.53</MinorDia>
+        <PitchDia>18.4</PitchDia>
+        <MinorDia>12.4</MinorDia>
         <TapDrill>19.5</TapDrill>
       </Thread>
     </Designation>

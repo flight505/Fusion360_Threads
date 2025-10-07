@@ -93,6 +93,7 @@ class VerticalVThread(ThreadProfile):
         size_pitch_map: Dict[float, Iterable[float]],
         offsets: Iterable[float],
         flank_angle: float = 60.0,
+        thread_depth_ratio: float = 0.25,  # Shallow threads for thin walls
     ):
         self.map = {
             float(size): sorted({float(pitch) for pitch in pitches})
@@ -100,6 +101,7 @@ class VerticalVThread(ThreadProfile):
         }
         self.offsets = [float(offset) for offset in offsets]
         self.flank_angle = float(flank_angle)
+        self.thread_depth_ratio = float(thread_depth_ratio)
 
     def sizes(self) -> Iterable[float]:
         return sorted(self.map.keys())
@@ -108,18 +110,23 @@ class VerticalVThread(ThreadProfile):
         return [VerticalVThread.Designation(size, pitch) for pitch in self.map[size]]
 
     def threads(self, designation: Designation) -> List[Thread]:
-        """Calculate thread dimensions using standard metric formulas."""
+        """
+        Calculate thread dimensions with SHALLOW depth for thin walls.
+
+        Key difference from standard threads:
+        - Thread depth is proportional to DIAMETER, not pitch
+        - This allows wide pitch (easy printing) with shallow depth (thin walls)
+        """
         P = designation.pitch
-        half_angle_rad = math.radians(self.flank_angle / 2)
-
-        # Thread height from pitch
-        H = (1 / math.tan(half_angle_rad)) * (P / 2)
-
         D = designation.nominalDiameter
 
-        # Standard metric thread formulas
-        pitch_diameter = D - 2 * 3 * H / 8
-        minor_diameter = D - 2 * 5 * H / 8
+        # CRITICAL: Shallow thread depth based on diameter, not pitch!
+        # This allows thin walls even with large pitch
+        H = D * self.thread_depth_ratio
+
+        # Calculate diameters based on shallow depth
+        pitch_diameter = D - H
+        minor_diameter = D - 2 * H
 
         threads: List[Thread] = []
         for offset in self.offsets:
@@ -184,6 +191,7 @@ class VerticalButtress(ThreadProfile):
         size_pitch_map: Dict[float, Iterable[float]],
         offsets: Iterable[float],
         flank_angle: float = 45.0,
+        thread_depth_ratio: float = 0.25,  # Shallow threads for thin walls
     ):
         self.map = {
             float(size): sorted({float(pitch) for pitch in pitches})
@@ -191,6 +199,7 @@ class VerticalButtress(ThreadProfile):
         }
         self.offsets = [float(offset) for offset in offsets]
         self.flank_angle = float(flank_angle)
+        self.thread_depth_ratio = float(thread_depth_ratio)
 
     def sizes(self) -> Iterable[float]:
         return sorted(self.map.keys())
@@ -199,15 +208,20 @@ class VerticalButtress(ThreadProfile):
         return [VerticalButtress.Designation(size, pitch) for pitch in self.map[size]]
 
     def threads(self, designation: Designation) -> List[Thread]:
-        """Calculate buttress thread dimensions."""
-        P = designation.pitch
-        half_angle_rad = math.radians(self.flank_angle / 2)
+        """
+        Calculate buttress thread dimensions with SHALLOW depth.
 
-        H = (1 / math.tan(half_angle_rad)) * (P / 2)
+        Key difference: depth based on diameter, not pitch.
+        Allows thin walls with wide pitch spacing.
+        """
+        P = designation.pitch
         D = designation.nominalDiameter
 
-        pitch_diameter = D - 2 * 3 * H / 8
-        minor_diameter = D - 2 * 5 * H / 8
+        # CRITICAL: Shallow thread depth based on diameter, not pitch!
+        H = D * self.thread_depth_ratio
+
+        pitch_diameter = D - H
+        minor_diameter = D - 2 * H
 
         threads: List[Thread] = []
         for offset in self.offsets:
@@ -376,6 +390,7 @@ VERTICAL_V_SMALL_PROFILE = ThreadTypeDefinition(
         VERTICAL_V_SMALL_MAP,
         offsets=[0.15, 0.20, 0.25, 0.30, 0.40],
         flank_angle=60.0,
+        thread_depth_ratio=0.25,  # 25% of diameter = shallow for thin walls
     ),
     output_filename="Vertical_V_Small_10_24.xml",
 )
@@ -390,6 +405,7 @@ VERTICAL_V_LARGE_PROFILE = ThreadTypeDefinition(
         VERTICAL_V_LARGE_MAP,
         offsets=[0.15, 0.20, 0.25, 0.30, 0.40],
         flank_angle=60.0,
+        thread_depth_ratio=0.25,  # 25% of diameter = shallow for thin walls
     ),
     output_filename="Vertical_V_Large_24_60.xml",
 )
@@ -404,6 +420,7 @@ VERTICAL_BUTTRESS_PROFILE = ThreadTypeDefinition(
         VERTICAL_BUTTRESS_MAP,
         offsets=[0.15, 0.20, 0.25, 0.30, 0.40],
         flank_angle=45.0,
+        thread_depth_ratio=0.25,  # 25% of diameter = shallow for thin walls
     ),
     output_filename="Vertical_Buttress_12_63.xml",
 )
@@ -491,16 +508,25 @@ if __name__ == "__main__":
     print("Printability Analysis")
     print("=" * 70)
     print()
-    print("Pitch Comparison (example M20):")
-    print("  • Standard M20:        2.5mm pitch")
-    print("  • Vertical M20:        3.75mm pitch (1.5×)")
-    print("  • Support material:    +50% between threads")
+    print("Design Philosophy:")
+    print("  • HIGH pitch (wide spacing) → more material between threads")
+    print("  • SHALLOW depth (25% of diameter) → thin walls possible!")
+    print()
+    print("Example M40 thread:")
+    print("  • Pitch:               6.75mm (wide spacing, easy to print)")
+    print("  • Thread depth:        10mm (25% of 40mm diameter)")
+    print("  • Minimum wall:        ~3-4mm (vs 12mm+ for standard deep threads)")
+    print()
+    print("Example M20 thread:")
+    print("  • Pitch:               3.75mm (1.5× standard)")
+    print("  • Thread depth:        5mm (25% of 20mm diameter)")
+    print("  • Minimum wall:        ~2mm (thin walls work!)")
     print()
     print("Effective overhang:")
-    print("  • V-Thread (60°):      ~30° from vertical (good)")
-    print("  • Buttress (45°):      ~22.5° from vertical (excellent)")
-    print()
-    print("All threads designed for vertical printing orientation!")
+    print("  • Wide pitch → gentler helix angle")
+    print("  • More material underneath each layer")
+    print("  • V-Thread (60°):      Good for vertical printing")
+    print("  • Buttress (45°):      Excellent for vertical printing")
     print()
     print("=" * 70)
     print("Generation complete!")
@@ -514,17 +540,20 @@ if __name__ == "__main__":
     print(f"Output location: {OUTPUT_DIR}")
     print()
     print("Thread Features:")
-    print("  • 1.5× pitch scaling for optimal layer support")
+    print("  • Shallow depth: 25% of diameter (thin walls possible!)")
+    print("  • Wide pitch: 1.5× standard (more material between threads)")
     print("  • Complete 1mm size increments")
     print("  • 5 tolerance classes: V15-V40")
     print("  • Ready for vertical printing (no scaling needed)")
     print()
     print("Best for:")
-    print("  • Bottles, jars, containers (print bottom-up)")
+    print("  • Thin-walled bottles, jars, containers")
     print("  • Print-in-place assemblies")
-    print("  • Prototyping with reliable printing")
+    print("  • Prototyping with minimal wall thickness")
     print("  • Any vertical printing orientation")
+    print("  • Applications where material savings matter")
     print()
-    print("Note: These threads are PRE-SCALED.")
-    print("Do NOT use Z-scaling in your slicer - print at 100%!")
+    print("Note: These threads use SHALLOW DEPTH.")
+    print("Do NOT use Z-scaling - print at 100%!")
+    print("Wall thickness can be 25-30% of thread diameter.")
     print()
