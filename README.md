@@ -2,20 +2,36 @@
 
 Custom thread profiles optimized for FDM 3D printing, designed to work reliably with consumer 3D printers.
 
-## 🎯 Two Thread Systems
+## 🎯 Three Thread Systems
+
+### ⬆️ Vertical-Optimized Threads ⭐ **EASIEST TO PRINT**
+
+**Pre-scaled threads for effortless vertical printing** - Just print at 100%, no scaling needed!
+
+- **1.5× pitch spacing** - 50% more support material between threads
+- **Gentler angles** - Significantly easier overhangs
+- **V-threads** (10-60mm) - General purpose, optimized pitch
+- **Buttress threads** (12-63mm) - Jar/container lids, one-way load bearing
+
+**Best for:** Vertical printing, bottles/jars, print-in-place, prototyping, reliable prints every time
+
+**Why use these?** No slicer scaling, no guesswork - these threads are already optimized for vertical printing with maximum "meat" underneath each layer.
+
+[📁 Get XML files](examples/vertical/)
 
 ### 🔩 [Traditional 3D-Printable Threads](docs/TRADITIONAL_THREADS.md)
 
 General-purpose threads with print-friendly pitches:
 - **V-threads** (2-60mm) - 60° profile, standard metric sizing
 - **Buttress threads** (12-63mm) - 45° profile, optimized for jars/containers
-- **Triple-start threads** (12-60mm) - 3× faster travel, quick-action closures ⚡ NEW
+- **Triple-start threads** (12-60mm) - 3× faster travel, quick-action closures
+- **Trapezoid threads** (10-60mm) - 25° minimal overhang angle
 
-**Best for:** General purpose threading, standard applications, when support material is acceptable
+**Best for:** Standard applications, when you want traditional metric sizing, compatibility with metal threads
 
-[📖 Read full documentation](docs/TRADITIONAL_THREADS.md) | [📁 Get XML files](examples/traditional/) | [⚡ Multi-start](examples/multi-start/)
+[📖 Read full documentation](docs/TRADITIONAL_THREADS.md) | [📁 Get XML files](examples/traditional/) | [⚡ Multi-start](examples/multi-start/) | [📐 Trapezoid](examples/trapezoid/)
 
-### 🍾 [SSR: Self-Supporting Rounded Threads](docs/SSR_THREADS.md) ⭐ NEW
+### 🍾 [SSR: Self-Supporting Rounded Threads](docs/SSR_THREADS.md)
 
 Innovative thread system that prints **without support material**:
 - **30° flank angles** - Creates ~35° overhangs (well under 45° FDM limit)
@@ -23,7 +39,7 @@ Innovative thread system that prints **without support material**:
 - **Bottom-up printing** - Print with threads facing up, no supports needed
 - **Three size ranges** - Small (10-24mm), Medium (24-42mm), Large (42-60mm)
 
-**Best for:** Bottles, containers, lids, water-tight seals, support-free printing
+**Best for:** Water-tight seals, smooth operation, support-free printing, specific SSR tolerance system
 
 [📖 Read full documentation](docs/SSR_THREADS.md) | [📁 Get XML files](examples/ssr/)
 
@@ -36,8 +52,11 @@ Innovative thread system that prints **without support material**:
 **Fastest way to get started:**
 
 1. **Download XML files** from [`examples/`](examples/) directory:
+   - [`examples/vertical/`](examples/vertical/) - ⭐ **Vertical-Optimized** (easiest to print!)
    - [`examples/traditional/`](examples/traditional/) - V-threads and Buttress
    - [`examples/ssr/`](examples/ssr/) - Self-Supporting Rounded threads
+   - [`examples/multi-start/`](examples/multi-start/) - Triple-start threads
+   - [`examples/trapezoid/`](examples/trapezoid/) - Trapezoid threads
 
 2. **Install in Fusion 360:**
    - **Windows:** `%localappdata%\Autodesk\webdeploy\Production\<version>\Fusion\Server\Fusion\Configuration\ThreadData`
@@ -58,11 +77,17 @@ Innovative thread system that prints **without support material**:
 git clone https://github.com/flight505/Fusion360_Threads.git
 cd Fusion360_Threads
 
+# Generate Vertical-Optimized threads (recommended!)
+python generators/vertical_threads.py
+
 # Generate traditional threads
 python generators/traditional_threads.py
 
 # Generate SSR threads
 python generators/ssr_threads.py
+
+# Generate triple-start threads
+python generators/triple_start_threads.py
 
 # XMLs appear in output/ directory
 ```
@@ -113,17 +138,22 @@ Z-scaling increases the pitch (vertical spacing between threads) while keeping t
 ```
 fusion360-threads/
 ├── examples/              # Ready-to-use XML files
+│   ├── vertical/         # ⭐ Vertical-Optimized threads (3 files) - EASIEST
 │   ├── traditional/      # V-threads and Buttress (3 files)
 │   ├── ssr/              # Self-Supporting Rounded (3 files)
-│   └── multi-start/      # Triple-start threads (1 file)
+│   ├── multi-start/      # Triple-start threads (1 file)
+│   └── trapezoid/        # Trapezoid threads (1 file)
 ├── generators/           # Python scripts to generate custom threads
+│   ├── vertical_threads.py      # ⭐ Vertical-Optimized generator
 │   ├── traditional_threads.py
 │   ├── ssr_threads.py
 │   ├── triple_start_threads.py
-│   └── README.md        # Customization guide
+│   ├── trapezoid_threads.py
+│   └── README.md                # Customization guide
 ├── docs/                # Detailed documentation
 │   ├── SSR_THREADS.md          # SSR thread system guide
 │   ├── TRADITIONAL_THREADS.md   # Traditional thread guide
+│   ├── THREAD_ANGLES_EXPLAINED.md  # Angle analysis & Z-scaling
 │   ├── INSTALLATION.md          # Installation instructions
 │   └── research/                # Deep research documents
 └── output/              # Your custom generated XMLs go here
