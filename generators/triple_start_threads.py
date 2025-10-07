@@ -187,10 +187,10 @@ class MultiStartMetric(ThreadProfile):
         pitch_diameter = D - 2 * 3 * H / 8
         minor_diameter = D - 2 * 5 * H / 8
 
-        # Calculate helix angle for reference (not used in XML)
-        helix_angle_deg = math.degrees(
-            math.atan(designation.lead / (math.pi * pitch_diameter))
-        )
+        # NOTE: Helix angle for triple-start is typically 6-8° from horizontal
+        # This is almost vertical, which creates overhang challenges when printing
+        # vertically. For better vertical printing, see high_helix_threads.py
+        # which uses 12-28 starts to achieve 20-30° helix angles.
 
         threads: List[Thread] = []
         for offset in self.offsets:
