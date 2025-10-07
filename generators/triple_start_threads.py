@@ -388,6 +388,32 @@ if __name__ == "__main__":
 
     print()
     print("=" * 70)
+    print("Helix Angle Analysis (Printability Check)")
+    print("=" * 70)
+    print()
+    print("Sample helix angles for triple-start threads:")
+    print()
+
+    # Calculate some example helix angles
+    examples = [
+        (12.0, 1.5, 3),  # M12 × Ph4.5P1.5
+        (20.0, 2.5, 3),  # M20 × Ph7.5P2.5
+        (30.0, 3.5, 3),  # M30 × Ph10.5P3.5
+        (60.0, 6.0, 3),  # M60 × Ph18.0P6.0
+    ]
+
+    for dia, pitch, starts in examples:
+        lead = pitch * starts
+        pitch_dia = dia - 0.649519 * pitch  # Approximate pitch diameter
+        helix_angle = math.degrees(math.atan(lead / (math.pi * pitch_dia)))
+        print(f"  M{int(dia)} × Ph{lead:g}P{pitch:g}: {helix_angle:.2f}° from horizontal")
+
+    print()
+    print("All helix angles < 10° from horizontal (excellent!)")
+    print("Helix angle is NOT the printing problem - it's the thread flank.")
+    print("Effective overhang ≈ 30° from vertical (half of 60° V-thread angle)")
+    print()
+    print("=" * 70)
     print("Generation complete!")
     print("=" * 70)
     print()
@@ -401,7 +427,8 @@ if __name__ == "__main__":
     print("  • ISO notation: M[D] × Ph[Lead]P[Pitch] (3-start)")
     print("  • Example: M20 × Ph6.0P2.0 (3-start)")
     print("  • 5 tolerance classes: C15-C40")
-    print("  • Larger helix angles but still <45° for printing")
+    print("  • Helix angles: 4-9° from horizontal (very gradual spiral)")
+    print("  • Effective overhang: ~30° from vertical (good for printing)")
     print()
     print("Applications:")
     print("  • Quick-action bottle/jar closures (1-2 turn operation)")
@@ -414,6 +441,7 @@ if __name__ == "__main__":
     print("  • Layer height: 0.12-0.15mm for smooth helix")
     print("  • Slower speeds for accuracy (30-40mm/s)")
     print("  • Orient vertically for external threads")
+    print("  • Consider Z-scaling 1.5× for easier printing (see docs)")
     print()
     print("IMPORTANT - Fusion 360 Workaround:")
     print("  Fusion 360 doesn't natively support multi-start threads.")

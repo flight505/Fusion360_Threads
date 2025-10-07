@@ -1,17 +1,24 @@
-# Thread Angles Explained: XML Angle vs Overhang Angle
+# Thread Angles Explained: Understanding Print Overhangs
 
-## ⚠️ Common Confusion: Two Different "Angles"
+## ⚠️ Common Confusion: THREE Different "Angles"
 
-When working with thread profiles, there are **two different angle measurements** that are often confused:
+When working with 3D-printed threads, there are **three different angle measurements**:
 
 ### 1. Thread Flank Angle (XML "Angle" Parameter)
-- This is the **included angle** between the two thread flanks
-- Specified in the XML `<Angle>` element
-- **NOT the same as overhang angle!**
+- The **included angle** between the two thread flanks in cross-section
+- Specified in the XML `<Angle>` element (e.g., 60° for V-threads)
+- This is what the thread profile looks like if you cut it perpendicular to the axis
 
-### 2. Overhang Angle (What Matters for 3D Printing)
-- Measured from **vertical** (Z-axis / build direction)
-- This is what determines printability
+### 2. Helix Angle (Thread Spiral Angle)
+- How steeply the thread spirals up the cylinder
+- Calculated as: `arctan(Pitch / (π × Diameter))`
+- **Almost always negligible!** Typical values: 2-7° from horizontal
+- Even triple-start threads (faster spiral) are only ~7° from horizontal
+
+### 3. Effective Overhang Angle (What REALLY Matters for Printing!)
+- The angle the printer nozzle sees as it prints the thread flank wrapping around
+- Approximately equal to **half the included angle** at the steepest points
+- **This is what determines printability**
 - **FDM rule: Keep under 45° from vertical**
 
 ---
@@ -212,6 +219,100 @@ Most slicers show overhang visualization:
 - **Red**: Problematic overhang (>45°)
 
 Use this to verify thread printability before committing to a long print.
+
+---
+
+## 🎨 Advanced Technique: Z-Scaling for Easier Printing
+
+### The Discovery
+
+**Vertically stretching (Z-scaling) threaded parts makes them MUCH easier to print!**
+
+When you scale a thread vertically (Z-axis only):
+- Diameter stays the same ✓
+- Thread pitch INCREASES (threads spread farther apart)
+- Thread flank angle becomes **gentler** (closer to vertical)
+- Each thread layer has more material underneath it
+- Overhangs become much easier for the printer
+
+### How It Works
+
+**Original M20 × 2.5mm thread:**
+```
+Pitch = 2.5mm
+Thread depth = ~1.1mm
+Material between threads = 1.4mm
+```
+
+**Z-scaled 1.5× (stretch vertically):**
+```
+Pitch = 2.5 × 1.5 = 3.75mm
+Thread depth = ~1.1mm (unchanged)
+Material between threads = 2.65mm (90% more support!)
+```
+
+The thread teeth become **wider** and **more gradual**, giving each layer much more support.
+
+### Practical Application
+
+**Method 1: Scale in Slicer (Easiest)**
+```
+In PrusaSlicer/Cura/etc:
+1. Import threaded STL
+2. Set scale: X=100%, Y=100%, Z=125% (1.25× stretch)
+3. Slice and print
+```
+
+**Method 2: Scale in Fusion 360**
+```
+1. Apply thread in Fusion 360
+2. Select the threaded body
+3. Modify → Scale
+4. Non-uniform scale: Z-axis = 1.25×
+5. Export STL
+```
+
+### Recommended Scaling Factors
+
+| Thread Type | Difficulty | Recommended Z-Scale | Result |
+|------------|------------|-------------------|---------|
+| **V-threads (60°)** | Moderate | 1.25× to 1.5× | Easy printing |
+| **Triple-start** | Steeper spiral | 1.5× to 2.0× | Much easier |
+| **SSR threads** | Already easy | 1.0× (no scaling needed) | Perfect as-is |
+| **Buttress/Trapezoid** | Already easy | 1.0× to 1.25× | Minor improvement |
+
+### Important Notes
+
+⚠️ **Mechanical Compatibility:**
+- Z-scaled threads will still *mate* with standard threads
+- They'll just have a coarser fit (fewer threads engaged)
+- For functional parts, both male and female should use same scale
+- For print-in-place parts, this is perfect!
+
+✅ **When to Use Z-Scaling:**
+- Print-in-place designs (bottle caps, enclosures)
+- Prototyping and fitment testing
+- Difficult-to-print overhangs on your specific printer
+- When you want faster, more reliable prints
+
+❌ **When NOT to Use Z-Scaling:**
+- Parts that must mate with metal standard threads
+- Precision applications requiring exact pitch
+- When strength/thread engagement is critical
+
+### Visual Comparison
+
+```
+Standard M20 × 2.5mm:          Z-Scaled 1.5× (M20 × 3.75mm effective):
+
+    ╱╲  ╱╲  ╱╲  ╱╲                  ╱  ╲    ╱  ╲    ╱  ╲
+   ╱  ╲╱  ╲╱  ╲╱  ╲                ╱    ╲  ╱    ╲  ╱    ╲
+  ════════════════════            ════════════════════════
+
+  Tight spacing                   Wider, gentler slopes
+  Steeper angles                  More support material
+  More challenging                Easier to print!
+```
 
 ---
 

@@ -73,6 +73,41 @@ Customize sizes, pitches, and tolerances by editing the generator scripts.
 
 ---
 
+## 🎨 Pro Tip: Z-Scaling for Easier Printing
+
+**Make any thread easier to print by vertically stretching it!**
+
+When you scale a threaded part on the Z-axis only (e.g., 125% or 150%), the threads become **wider and gentler**, making them much easier to print:
+
+### Quick Guide
+
+**In Your Slicer (Easiest):**
+```
+1. Import threaded STL
+2. Scale: X=100%, Y=100%, Z=125%
+3. Slice and print!
+```
+
+**Recommended Z-Scale Factors:**
+- **V-threads / Buttress**: 1.25× to 1.5× (125-150%)
+- **Triple-start threads**: 1.5× to 2.0× (150-200%)
+- **SSR threads**: Already optimized, no scaling needed
+- **Trapezoid threads**: Already optimized, 1.0-1.25× if desired
+
+### Why It Works
+
+Z-scaling increases the pitch (vertical spacing between threads) while keeping the diameter the same. This:
+- ✅ Gives each thread layer more support material underneath
+- ✅ Makes the thread flanks more gradual (gentler angles)
+- ✅ Reduces overhang difficulty significantly
+- ✅ Still mates with standard threads (just coarser engagement)
+
+**Perfect for:** Print-in-place designs, prototyping, difficult-to-print threads
+
+[📖 Full Z-scaling guide and math](docs/THREAD_ANGLES_EXPLAINED.md#-advanced-technique-z-scaling-for-easier-printing)
+
+---
+
 ## 📂 Repository Structure
 
 ```
