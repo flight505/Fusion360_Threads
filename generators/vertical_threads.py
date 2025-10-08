@@ -93,7 +93,7 @@ class VerticalVThread(ThreadProfile):
         size_pitch_map: Dict[float, Iterable[float]],
         offsets: Iterable[float],
         flank_angle: float = 60.0,
-        thread_depth_ratio: float = 0.25,  # Shallow threads for thin walls
+        thread_depth_ratio: float = 0.06,  # 6% depth for practical 3D printing
     ):
         self.map = {
             float(size): sorted({float(pitch) for pitch in pitches})
@@ -191,7 +191,7 @@ class VerticalButtress(ThreadProfile):
         size_pitch_map: Dict[float, Iterable[float]],
         offsets: Iterable[float],
         flank_angle: float = 45.0,
-        thread_depth_ratio: float = 0.25,  # Shallow threads for thin walls
+        thread_depth_ratio: float = 0.06,  # 6% depth for practical 3D printing
     ):
         self.map = {
             float(size): sorted({float(pitch) for pitch in pitches})
@@ -390,7 +390,7 @@ VERTICAL_V_SMALL_PROFILE = ThreadTypeDefinition(
         VERTICAL_V_SMALL_MAP,
         offsets=[0.15, 0.20, 0.25, 0.30, 0.40],
         flank_angle=60.0,
-        thread_depth_ratio=0.25,  # 25% of diameter = shallow for thin walls
+        thread_depth_ratio=0.06,  # 6% of diameter for practical 3D printing
     ),
     output_filename="Vertical_V_Small_10_24.xml",
 )
@@ -405,7 +405,7 @@ VERTICAL_V_LARGE_PROFILE = ThreadTypeDefinition(
         VERTICAL_V_LARGE_MAP,
         offsets=[0.15, 0.20, 0.25, 0.30, 0.40],
         flank_angle=60.0,
-        thread_depth_ratio=0.25,  # 25% of diameter = shallow for thin walls
+        thread_depth_ratio=0.06,  # 6% of diameter for practical 3D printing
     ),
     output_filename="Vertical_V_Large_24_60.xml",
 )
@@ -420,7 +420,7 @@ VERTICAL_BUTTRESS_PROFILE = ThreadTypeDefinition(
         VERTICAL_BUTTRESS_MAP,
         offsets=[0.15, 0.20, 0.25, 0.30, 0.40],
         flank_angle=45.0,
-        thread_depth_ratio=0.25,  # 25% of diameter = shallow for thin walls
+        thread_depth_ratio=0.06,  # 6% of diameter for practical 3D printing
     ),
     output_filename="Vertical_Buttress_12_63.xml",
 )
@@ -514,13 +514,13 @@ if __name__ == "__main__":
     print()
     print("Example M40 thread:")
     print("  • Pitch:               6.75mm (wide spacing, easy to print)")
-    print("  • Thread depth:        10mm (25% of 40mm diameter)")
-    print("  • Minimum wall:        ~3-4mm (vs 12mm+ for standard deep threads)")
+    print("  • Thread depth:        2.4mm (6% of 40mm diameter)")
+    print("  • Minimum wall:        ~1-2mm (ultra-thin walls!)")
     print()
     print("Example M20 thread:")
     print("  • Pitch:               3.75mm (1.5× standard)")
-    print("  • Thread depth:        5mm (25% of 20mm diameter)")
-    print("  • Minimum wall:        ~2mm (thin walls work!)")
+    print("  • Thread depth:        1.2mm (6% of 20mm diameter)")
+    print("  • Minimum wall:        ~0.8mm (ultra-thin walls work!)")
     print()
     print("Effective overhang:")
     print("  • Wide pitch → gentler helix angle")
@@ -540,7 +540,7 @@ if __name__ == "__main__":
     print(f"Output location: {OUTPUT_DIR}")
     print()
     print("Thread Features:")
-    print("  • Shallow depth: 25% of diameter (thin walls possible!)")
+    print("  • Ultra-shallow depth: 6% of diameter (ultra-thin walls!)")
     print("  • Wide pitch: 1.5× standard (more material between threads)")
     print("  • Complete 1mm size increments")
     print("  • 5 tolerance classes: V15-V40")
@@ -555,5 +555,5 @@ if __name__ == "__main__":
     print()
     print("Note: These threads use SHALLOW DEPTH.")
     print("Do NOT use Z-scaling - print at 100%!")
-    print("Wall thickness can be 25-30% of thread diameter.")
+    print("Wall thickness can be as low as 6-10% of thread diameter.")
     print()

@@ -113,7 +113,7 @@ class HorizontalFlat(ThreadProfile):
         self,
         size_pitch_map: Dict[float, Iterable[float]],
         offsets: Iterable[float],
-        thread_depth_ratio: float = 0.15,  # Very shallow: 15% of diameter
+        thread_depth_ratio: float = 0.05,  # 5% depth for practical 3D printing
     ):
         self.map = {
             float(size): sorted({float(pitch) for pitch in pitches})
@@ -133,7 +133,7 @@ class HorizontalFlat(ThreadProfile):
         Calculate thread dimensions for horizontal printing.
 
         Key Innovation:
-        - ULTRA-shallow depth (15% of diameter)
+        - ULTRA-shallow depth (5% of diameter)
         - When printed horizontally, this creates flat contact areas
         - Wide pitch (2× standard) for strong layer adhesion
         """
@@ -252,7 +252,7 @@ HORIZONTAL_PROFILE = ThreadTypeDefinition(
     profile=HorizontalFlat(
         HORIZONTAL_MAP,
         offsets=[0.20, 0.25, 0.30, 0.35, 0.40],
-        thread_depth_ratio=0.15,  # Ultra-shallow for flat effect
+        thread_depth_ratio=0.05,  # 5% depth for practical 3D printing
     ),
     output_filename="Horizontal_Flat_12_60.xml",
 )
@@ -323,7 +323,7 @@ if __name__ == "__main__":
     print("    bottom  bottom  bottom")
     print()
     print("Design Features:")
-    print("  • Ultra-shallow depth (15% of diameter)")
+    print("  • Ultra-shallow depth (5% of diameter)")
     print("  • Wide pitch (2× standard) for layer strength")
     print("  • Flat top/bottom contact surfaces")
     print("  • No support material needed!")
@@ -351,11 +351,11 @@ if __name__ == "__main__":
     print("Design Analysis")
     print("=" * 70)
     print()
-    print("Wall Thickness (15% depth):")
-    print("  • M12: 1.8mm depth, ~0.8mm walls possible")
-    print("  • M20: 3.0mm depth, ~1.2mm walls possible")
-    print("  • M40: 6.0mm depth, ~2.5mm walls possible")
-    print("  • M60: 9.0mm depth, ~3.5mm walls possible")
+    print("Wall Thickness (5% depth):")
+    print("  • M12: 0.6mm depth, ~0.3mm walls possible")
+    print("  • M20: 1.0mm depth, ~0.5mm walls possible")
+    print("  • M40: 2.0mm depth, ~1mm walls possible")
+    print("  • M60: 3.0mm depth, ~1.5mm walls possible")
     print()
     print("Strength Advantages:")
     print("  ✓ Layer lines perpendicular to thread axis")
@@ -379,7 +379,7 @@ if __name__ == "__main__":
     print(f"Output location: {OUTPUT_DIR}")
     print()
     print("Thread Features:")
-    print("  • Depth: 15% of diameter (ultra-shallow)")
+    print("  • Depth: 5% of diameter (ultra-shallow)")
     print("  • Pitch: 2× standard (wide spacing)")
     print("  • Complete 1mm size increments")
     print("  • 5 tolerance classes: F20-F40")

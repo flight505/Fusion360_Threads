@@ -98,7 +98,7 @@ class HighHelixACME(ThreadProfile):
             self.lead = self.pitch * self.starts
 
             # Calculate actual helix angle
-            pitch_dia = diameter - (diameter * 0.2)  # Approximate
+            pitch_dia = diameter - (diameter * 0.05)  # Approximate
             self.helix_angle = math.degrees(
                 math.atan(self.lead / (math.pi * pitch_dia))
             )
@@ -112,7 +112,7 @@ class HighHelixACME(ThreadProfile):
         self,
         size_pitch_starts_map: Dict[float, Iterable[Tuple[float, int]]],
         offsets: Iterable[float],
-        thread_depth_ratio: float = 0.20,  # Shallow: 20% of diameter
+        thread_depth_ratio: float = 0.05,  # 5% depth for practical 3D printing
     ):
         self.map = {}
         for size, pitch_starts_list in size_pitch_starts_map.items():
@@ -136,7 +136,7 @@ class HighHelixACME(ThreadProfile):
         Calculate ACME-style thread dimensions.
 
         Key features:
-        - Shallow depth (20% of diameter) for thin walls
+        - Ultra-shallow depth (5% of diameter) for ultra-thin walls
         - Geometry uses PITCH for calculations (not lead)
         - Lead only affects helix angle (XML <Pitch> element)
         """
@@ -256,7 +256,7 @@ HIGH_HELIX_PROFILE = ThreadTypeDefinition(
     profile=HighHelixACME(
         HIGH_HELIX_MAP,
         offsets=[0.20, 0.25, 0.30, 0.35, 0.40],
-        thread_depth_ratio=0.20,  # 20% depth for thin walls
+        thread_depth_ratio=0.05,  # 5% depth for practical 3D printing
     ),
     output_filename="HighHelix_ACME_12_60.xml",
 )
@@ -358,7 +358,7 @@ if __name__ == "__main__":
     print("Sample Helix Angles:")
     for dia, pitch, starts in examples:
         lead = pitch * starts
-        pitch_dia = dia - (dia * 0.2)
+        pitch_dia = dia - (dia * 0.05)
         helix = math.degrees(math.atan(lead / (math.pi * pitch_dia)))
         print(f"  M{int(dia)}: {starts}-start × {pitch}mm = {lead}mm lead → {helix:.1f}° helix")
 
@@ -377,15 +377,15 @@ if __name__ == "__main__":
     print()
     print("Thread Features:")
     print("  • Helix angles: 20-27° (best practical for vertical printing)")
-    print("  • Thread depth: 20% of diameter (thin walls!)")
+    print("  • Thread depth: 5% of diameter (ultra-thin walls!)")
     print("  • Multi-start: 12-28 starts depending on size")
     print("  • ACME profile: 29° angle, flat-topped")
     print("  • 5 tolerance classes: H20-H40")
     print()
     print("Wall Thickness:")
-    print("  • M20: 4mm depth, ~1.5mm walls possible")
-    print("  • M40: 8mm depth, ~2.5-3mm walls possible")
-    print("  • M60: 12mm depth, ~4mm walls possible")
+    print("  • M20: 1.0mm depth, ~0.5mm walls possible")
+    print("  • M40: 2.0mm depth, ~1mm walls possible")
+    print("  • M60: 3.0mm depth, ~1.5mm walls possible")
     print()
     print("Best for:")
     print("  • VERTICAL printing orientation (threads up)")
