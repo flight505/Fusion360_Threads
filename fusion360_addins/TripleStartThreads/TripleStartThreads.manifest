@@ -1,0 +1,14 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"addin",
+	"id":	"5a7e8f9c-triple-start-thread-generator",
+	"author":	"Fusion360_Threads Project",
+	"description":	{
+		"":	"Automates creation of segmented triple-start threads optimized for 3D printing. Features face-based selection, multiple thread profiles, automatic tolerancing, and alignment features for perfect engagement."
+	},
+	"version":	"1.0.0",
+	"runOnStartup":	false,
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
+
