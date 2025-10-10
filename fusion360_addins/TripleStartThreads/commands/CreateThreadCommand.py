@@ -14,7 +14,7 @@ import os
 # Add parent directory to path to import lib modules
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
-from lib import thread_geometry, thread_profiles, fusion_helpers
+from lib import thread_geometry, thread_profiles, fusion_helpers, thread_generator
 
 
 # Global command inputs for access across handlers
@@ -294,23 +294,86 @@ class CreateThreadCommandExecuteHandler(adsk.core.CommandEventHandler):
                 if result == adsk.core.DialogResults.DialogNo:
                     return
             
-            # Create threads
+            # Prepare parameters dictionary
+            generation_params = {
+                'pitch': pitch,
+                'tolerance_offset': tolerance_offset,
+                'profile_type': profile_type,
+                'segment_arc': segment_arc,
+                'add_chamfer': chamfer_enabled,
+                'chamfer_distance': chamfer_distance if chamfer_enabled else 0,
+                'add_stops': stops_enabled,
+                'stop_type': stop_type if stops_enabled else None
+            }
+            
+            # Get component
+            component = fusion_helpers.get_component_from_face(male_face)
+            
+            # Generate male thread
+            _ui.messageBox('Generating male (external) thread...', 'Thread Generation')
+            
+            male_success, male_msg, male_features = thread_generator.generate_male_thread(
+                component,
+                male_info,
+                generation_params
+            )
+            
+            if not male_success:
+                _ui.messageBox(f'Male thread generation failed:\n{male_msg}', 'Error')
+                return
+            
+            # Generate female thread
+            _ui.messageBox('Generating female (internal) thread...', 'Thread Generation')
+            
+            female_success, female_msg, female_features = thread_generator.generate_female_thread(
+                component,
+                female_info,
+                generation_params
+            )
+            
+            if not female_success:
+                _ui.messageBox(f'Female thread generation failed:\n{female_msg}', 'Error')
+                return
+            
+            # Add alignment stops if requested
+            if stops_enabled:
+                male_stop_success, male_stop_msg = thread_generator.add_alignment_stops(
+                    component,
+                    male_info,
+                    generation_params,
+                    stop_type
+                )
+                
+                female_stop_success, female_stop_msg = thread_generator.add_alignment_stops(
+                    component,
+                    female_info,
+                    generation_params,
+                    stop_type
+                )
+            
+            # Success message
+            engagement_turns = thread_geometry.calculate_engagement_turns(
+                avg_length,
+                thread_dims['lead']
+            )
+            
             _ui.messageBox(
-                'Thread generation will be implemented in the next phase.\n\n'
-                f'Parameters:\n'
+                'Thread generation complete!\n\n'
+                f'Male thread: {male_msg}\n'
+                f'Female thread: {female_msg}\n\n'
+                f'Thread Details:\n'
                 f'- Nominal diameter: {nominal_diameter:.2f}mm\n'
                 f'- Pitch: {pitch}mm (Lead: {thread_dims["lead"]}mm)\n'
                 f'- Profile: {profile_type}\n'
                 f'- Tolerance: {tolerance_offset}mm\n'
-                f'- Segment arc: {segment_arc}°\n'
-                f'- Chamfers: {"Yes" if chamfer_enabled else "No"}\n'
-                f'- Alignment stops: {stop_type if stops_enabled else "No"}',
-                'Thread Generation'
+                f'- Engagement turns: {engagement_turns:.1f}\n'
+                f'- Helix angle: {thread_dims["helix_angle_deg"]:.1f}°\n\n'
+                f'Next Steps:\n'
+                f'1. Export both parts as STL\n'
+                f'2. Slice with recommended settings (see docs)\n'
+                f'3. Print and test engagement',
+                'Success'
             )
-            
-            # TODO: Implement actual thread generation
-            # generate_male_thread(male_info, thread_dims, segment_arc, chamfer_distance)
-            # generate_female_thread(female_info, thread_dims, segment_arc, chamfer_distance)
             
         except:
             if _ui:
